@@ -5,9 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Samad Shukr — Full-Stack Developer & Software Engineer in Erbil, Iraq</title>
     <meta name="description"
-        content="View the CV of Samad Shukr, a Full-Stack Developer & Software Engineer in Erbil, Iraq, experienced in Flutter, Node.js, Laravel, Vue.js, and backend solutions.">>
+        content="View the CV of Samad Shukr, a Full-Stack Developer & Software Engineer in Erbil, Iraq, experienced in Flutter, Node.js, Laravel, Vue.js, and backend solutions.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://portfilio-sand-mu.vercel.app/cv.html">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Samad Shukr — CV">
+    <meta property="og:url" content="https://portfilio-sand-mu.vercel.app/cv.html">
+    <meta property="og:image" content="https://portfilio-sand-mu.vercel.app/assets/img/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -32,8 +40,9 @@
         .section-head span{font-size:var(--fs-sm);color:var(--color-accent);font-weight:500}
         .summary{font-size:1.5rem;color:var(--color-text);max-width:72ch}
         .summary strong{color:var(--color-white)}
-        .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
-        .skill-chip{background:var(--color-bg-secondary);border:1px solid var(--color-border);padding:.8rem 1rem;border-radius:.4rem;font-size:1.4rem;font-weight:500;color:var(--color-text-light);text-align:center}
+        .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem 4rem}
+        .skills-grid{display:flex;flex-wrap:wrap;gap:.8rem}
+        .skill-chip{background:var(--color-bg-secondary);border:1px solid var(--color-border);padding:.6rem 1.2rem;border-radius:.4rem;font-size:1.4rem;font-weight:500;color:var(--color-text-light);text-align:center}
         .skill-cat{font-size:var(--fs-sm);font-weight:600;color:var(--color-accent);text-transform:uppercase;letter-spacing:.4px;margin-bottom:.8rem;display:block}
         .timeline{position:relative;padding-left:1.6rem}
         .timeline::before{content:"";position:absolute;left:.5rem;top:0;bottom:0;width:2px;background:var(--color-border)}
@@ -63,10 +72,55 @@
         .store-pill.apple i{color:#000}
         .apps-note{margin-top:1.4rem;font-size:var(--fs-sm);color:var(--color-text)}
         .cv-footer{border-top:1px solid var(--color-border);padding-top:2rem;font-size:var(--fs-sm);color:var(--color-text);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+        .cv-toolbar{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;flex-wrap:wrap;padding-top:2.4rem;font-size:1.4rem;font-weight:600}
+        .cv-toolbar a{display:inline-flex;align-items:center;gap:.6rem;color:var(--color-text-light);text-decoration:none;padding:.8rem 1.4rem;border:1px solid var(--color-border);border-radius:.8rem;transition:border-color .2s,color .2s}
+        .cv-toolbar a:hover{border-color:var(--color-white);color:var(--color-white)}
+        .apps-note a{color:var(--color-text-light)}
+        /* Print / PDF version: light A4 layout. cv.pdf is generated from this page. */
+        @page{size:A4;margin:12mm 13mm 14mm}
+        @media print{
+            :root{--color-bg:#ffffff;--color-bg-secondary:#f8fafc;--color-text:#475569;--color-text-light:#1e293b;--color-white:#0f172a;--color-accent:#4f46e5;--color-border:#e2e8f0}
+            *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+            html{font-size:50%}
+            body{background:#fff}
+            .container{max-width:none;padding:0}
+            .cv-toolbar{display:none}
+            section{margin-bottom:2.4rem}
+            .cv-header{background:linear-gradient(115deg,#0b1020 0%,#1b2552 55%,#38457f 100%);border:0;border-radius:12px;padding:3rem 3.4rem 2.6rem;margin-bottom:2.6rem}
+            .cv-name{color:#fff}
+            .cv-role{color:#a5b4fc}
+            .cv-contact,.cv-contact a{color:#dbe2ff}
+            .cv-contact i{color:#a5b4fc!important}
+            .cv-contact .sep{color:#6b7aa8}
+            .section-head{border-bottom:2px solid #0f172a;padding-bottom:.6rem;margin-bottom:1.2rem;break-after:avoid}
+            .section-head h2{color:#0f172a;letter-spacing:.08em;font-weight:700}
+            .summary{max-width:none}
+            .skills{gap:1.4rem 4rem}
+            .skill-cat{color:#6366f1}
+            .skill-chip{background:#eef2ff;border-color:#c7d2fe;color:#3730a3;padding:.4rem 1rem;font-size:1.3rem}
+            .timeline::before{background:#cbd5e1}
+            .tl-item{margin-bottom:1.6rem}
+            .tl-item::before{border-color:#6366f1;background:#fff}
+            .tl-org{color:#475569;font-style:italic}
+            .tl-item,.edu-item,.app-card{break-inside:avoid}
+            .apps-section{break-before:page}
+            .apps-intro{margin-bottom:1.2rem;max-width:none}
+            .apps-grid{grid-template-columns:repeat(4,1fr);gap:.8rem}
+            .app-card{background:#f8fafc;border-color:#e2e8f0;padding:.9rem 1rem}
+            .app-pub{color:#64748b;font-style:italic}
+            .store-pill.apple{border-color:#0f172a;color:#0f172a;background:#fff}
+            .store-pill.apple i{color:#0f172a}
+            .apps-note a{color:#4f46e5}
+            .cv-footer{color:#94a3b8}
+        }
     </style>
 </head>
 <body>
     <div class="container">
+        <nav class="cv-toolbar" aria-label="CV">
+            <a href="index.html"><i class="ri-arrow-left-line" aria-hidden="true"></i> Back to portfolio</a>
+            <a href="cv.pdf" download><i class="ri-download-line" aria-hidden="true"></i> Download PDF</a>
+        </nav>
         <header class="cv-header">
             <h1 class="cv-name">Samad <mark>Shukr</mark></h1>
             <div class="cv-role">Full-Stack Developer & Software Engineer</div>
@@ -84,37 +138,49 @@
         </header>
         <section>
             <div class="section-head"><i class="ri-user-line"></i><h2>Profile</h2></div>
-            <p class="summary">Full-stack developer and software engineer with <strong>6+ years in mobile development</strong>, building complete digital products with Flutter, Node.js, Express.js, Laravel, Vue.js, MongoDB, and Firebase. I have <strong>built or contributed to 20+ published mobile applications</strong> on Google Play and the Apple App Store, collaborating with publishers such as Jiasaz Company, Smart Vision IQ, Dwrandaz, and Kardokh Hussein.</p>
+            <p class="summary">Full-stack developer and software engineer with <strong>6+ years in mobile development</strong>, building complete digital products with Flutter, Node.js, Express.js, Laravel, Vue.js, MongoDB, and Firebase. I have <strong>built or contributed to 30+ published mobile applications</strong> on Google Play and the Apple App Store, collaborating with publishers such as Jiasaz Company, Smart Vision IQ, Dwrandaz, and Kardokh Hussein.</p>
         </section>
         <section>
             <div class="section-head"><i class="ri-code-line"></i><h2>Skills</h2></div>
-            <span class="skill-cat">Mobile</span>
-            <div class="skills-grid">
-                <span class="skill-chip">Flutter</span>
-                <span class="skill-chip">Dart</span>
-            </div>
-            <span class="skill-cat">Backend</span>
-            <div class="skills-grid">
-                <span class="skill-chip">Node.js</span>
-                <span class="skill-chip">Express.js</span>
-                <span class="skill-chip">Laravel</span>
-                <span class="skill-chip">Mongoose</span>
-            </div>
-            <span class="skill-cat">Database</span>
-            <div class="skills-grid">
-                <span class="skill-chip">MongoDB</span>
-                <span class="skill-chip">Firebase</span>
-            </div>
-            <span class="skill-cat">Frontend</span>
-            <div class="skills-grid">
-                <span class="skill-chip">Vue.js</span>
-                <span class="skill-chip">HTML5</span>
-            </div>
-            <span class="skill-cat">Tools &amp; Platforms</span>
-            <div class="skills-grid">
-                <span class="skill-chip">Git</span>
-                <span class="skill-chip">Google Play Console</span>
-                <span class="skill-chip">Apple App Store Connect</span>
+            <div class="skills">
+                <div class="skill-group">
+                    <span class="skill-cat">Mobile</span>
+                    <div class="skills-grid">
+                        <span class="skill-chip">Flutter</span>
+                        <span class="skill-chip">Dart</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-cat">Backend</span>
+                    <div class="skills-grid">
+                        <span class="skill-chip">Node.js</span>
+                        <span class="skill-chip">Express.js</span>
+                        <span class="skill-chip">Laravel</span>
+                        <span class="skill-chip">Mongoose</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-cat">Database</span>
+                    <div class="skills-grid">
+                        <span class="skill-chip">MongoDB</span>
+                        <span class="skill-chip">Firebase</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-cat">Frontend</span>
+                    <div class="skills-grid">
+                        <span class="skill-chip">Vue.js</span>
+                        <span class="skill-chip">HTML5</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-cat">Tools &amp; Platforms</span>
+                    <div class="skills-grid">
+                        <span class="skill-chip">Git</span>
+                        <span class="skill-chip">Google Play Console</span>
+                        <span class="skill-chip">Apple App Store Connect</span>
+                    </div>
+                </div>
             </div>
         </section>
         <section>
@@ -165,9 +231,9 @@
                 <p style="font-size:1.4rem;color:var(--color-text);">Software engineering studies.</p>
             </div>
         </section>
-        <section>
+        <section class="apps-section">
             <div class="section-head"><i class="ri-store-line"></i><h2>Published Apps</h2></div>
-            <p class="apps-intro"><strong>20+ apps</strong> published on Google Play and the Apple App Store — built, contributed to, or released for the publishers listed below.</p>
+            <p class="apps-intro"><strong>30+ apps</strong> published on Google Play and the Apple App Store — built, contributed to, or released for the publishers listed below.</p>
             <h3 style="font-size:1.5rem;font-weight:600;color:var(--color-white);margin:1.6rem 0 0.8rem;">Built</h3>
             <div class="apps-grid">
                 <div class="app-card"><div class="app-title">Eagle Express</div><span class="app-pub">Eagle Express Iraq</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span><span class="store-pill apple"><i class="ri-apple-fill"></i> App Store</span></div></div>
@@ -176,6 +242,7 @@
                 <div class="app-card"><div class="app-title">Kal Co</div><span class="app-pub">Kal Company</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span><span class="store-pill apple"><i class="ri-apple-fill"></i> App Store</span></div></div>
                 <div class="app-card"><div class="app-title">Mihan Jobseeker</div><span class="app-pub">Dwrandaz</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span><span class="store-pill apple"><i class="ri-apple-fill"></i> App Store</span></div></div>
                 <div class="app-card"><div class="app-title">Wallpy</div><span class="app-pub">—</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span></div></div>
+                <div class="app-card"><div class="app-title">Wzari</div><span class="app-pub">Smart Vision IQ</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span></div></div>
                 <div class="app-card"><div class="app-title">Box Cargo</div><span class="app-pub">Jiasaz Company</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span></div></div>
                 <div class="app-card"><div class="app-title">Dalen Logistics</div><span class="app-pub">Jiasaz Company</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span></div></div>
                 <div class="app-card"><div class="app-title">AKQ Logistic</div><span class="app-pub">Jiasaz Company</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span></div></div>
@@ -206,7 +273,7 @@
                 <div class="app-card"><div class="app-title">Asna</div><span class="app-pub">Kardokh Hussein</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span></div></div>
                 <div class="app-card"><div class="app-title">Shkar Co</div><span class="app-pub">Kardokh Hussein</span><div class="app-stores"><span class="store-pill play"><i class="ri-google-play-fill"></i> Play</span></div></div>
             </div>
-            <p class="apps-note">Futian and London Glass are also among the published releases on Google Play and the App Store. Full list with store links available on my portfolio.</p>
+            <p class="apps-note">Futian and London Glass are also among the published releases on Google Play and the App Store. Full list with store links available on <a href="https://portfilio-sand-mu.vercel.app/#projects">my portfolio</a>.</p>
         </section>
         <footer class="cv-footer">
             <div>Samad Shukr — CV</div>
