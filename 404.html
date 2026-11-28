@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found – Samad Shukr</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#050505">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Absolute paths: this page is served for any missing URL, at any depth. -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <style>
+        .not-found {
+            display: grid;
+            place-items: center;
+            min-height: 100svh;
+            padding-block: 4rem;
+            text-align: center;
+        }
+
+        .not-found .eyebrow {
+            justify-content: center;
+        }
+
+        .not-found__code {
+            color: var(--white);
+            font-size: clamp(9rem, 22vw, 16rem);
+            line-height: 1;
+            letter-spacing: -0.04em;
+        }
+
+        .not-found__title {
+            margin-top: 1.6rem;
+            font-size: var(--fs-xl);
+        }
+
+        .not-found__text {
+            max-width: 44rem;
+            margin: 1.4rem auto 3.2rem;
+            color: var(--text-strong);
+        }
+
+        .not-found__actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="not-found">
+        <div class="container">
+            <p class="eyebrow">SKYRO · Samad Shukr</p>
+            <p class="not-found__code" aria-hidden="true">404</p>
+            <h1 class="not-found__title">This page doesn't exist</h1>
+            <p class="not-found__text">The link may be broken, or the page may have moved. Everything you need is on the main portfolio.</p>
+            <div class="not-found__actions">
+                <a class="btn btn--primary" href="/">Back to portfolio <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                <a class="btn btn--ghost" href="/#projects">See projects</a>
+                <a class="btn btn--ghost" href="/#contact">Contact me</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
