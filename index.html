@@ -3,27 +3,35 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Samad Shukr – Full-Stack Developer in Erbil, Iraq</title>
     <meta name="description"
         content="Hire Samad Shukr, a Full-Stack Developer in Erbil, Iraq. Experienced in Flutter, Node.js, Laravel, Vue.js, backend APIs and complete software solutions. Available for freelance and remote work.">
+    <meta name="author" content="Samad Shukr">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://portfilio-sand-mu.vercel.app/">
     <meta name="theme-color" content="#050505">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- Open Graph / Twitter -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Samad Shukr – Full-Stack Software Engineer">
     <meta property="og:description"
         content="Hire Samad Shukr, a Full-Stack Developer in Erbil, Iraq. Experienced in Flutter, Node.js, Laravel, Vue.js, backend APIs and complete software solutions. Available for freelance and remote work.">
     <meta property="og:url" content="https://portfilio-sand-mu.vercel.app/">
-    <meta property="og:image" content="https://portfilio-sand-mu.vercel.app/assets/img/samad.png">
-    <meta property="og:image:alt" content="Samad Shukr, full-stack developer">
+    <meta property="og:image" content="https://portfilio-sand-mu.vercel.app/assets/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Samad Shukr – Full-Stack Developer &amp; Software Engineer, available for freelance and remote work">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Samad Shukr – Full-Stack Software Engineer">
     <meta name="twitter:description"
         content="Hire Samad Shukr, a Full-Stack Developer in Erbil, Iraq. Experienced in Flutter, Node.js, Laravel, Vue.js, backend APIs and complete software solutions. Available for freelance and remote work.">
-    <meta name="twitter:image" content="https://portfilio-sand-mu.vercel.app/assets/img/samad.png">
+    <meta name="twitter:image" content="https://portfilio-sand-mu.vercel.app/assets/img/og-image.png">
+
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
@@ -39,120 +47,125 @@
                 "addressRegion": "Kurdistan Region",
                 "addressCountry": "IQ"
             },
-            "knowsAbout": [
-                "Full-stack development",
-                "Flutter",
-                "Node.js",
-                "Express.js",
-                "Laravel",
-                "Vue.js",
-                "MongoDB",
-                "Firebase"
-            ],
+            "knowsAbout": ["Full-stack development", "Flutter", "Node.js", "Express.js", "Laravel", "Vue.js", "MongoDB", "Firebase"],
             "sameAs": [
                 "https://www.linkedin.com/in/samad-shukr-34a7491aa",
                 "https://github.com/SamadDev"
             ]
         }
     </script>
-    <!--=================== Google Fonts ====================-->
+
+    <!-- Fonts & icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
 
-    <!--=================== Remixicons ====================-->
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-    <!--=================== SwiperJS CSS ====================-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
-
-    <!--=================== Main CSS ====================-->
     <link rel="stylesheet" href="assets/css/main.css">
-
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <!--=================== Header ====================-->
     <header id="header" class="header">
         <div class="container">
-            <nav class="nav">
-                <a href="index.html" class="nav__brand" aria-label="SKYRO home">
+            <nav class="nav" aria-label="Main">
+                <a href="#hero" class="nav__brand" aria-label="SKYRO – back to top">
                     <span class="nav__wordmark">SKYRO</span>
                     <span class="nav__tagline">Building Digital Solutions</span>
                 </a>
+
                 <div class="nav__menu" id="nav-menu">
                     <ul class="nav__list">
-                        <li class="nav__item"><a href="#hero" class="nav__link">Home</a></li>
-                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                        <li class="nav__item"><a href="#qualification" class="nav__link">Qualification</a></li>
-                        <li class="nav__item"><a href="#project" class="nav__link">Projects</a></li>
-                        <li class="nav__item"><a href="#blog" class="nav__link">Blog</a></li>
-                        <li class="nav__item"><a href="#footer" class="nav__link">Contact</a></li>
+                        <li><a href="#about" class="nav__link">About</a></li>
+                        <li><a href="#services" class="nav__link">Services</a></li>
+                        <li><a href="#projects" class="nav__link">Projects</a></li>
+                        <li><a href="#experience" class="nav__link">Experience</a></li>
+                        <li><a href="#contact" class="nav__link">Contact</a></li>
+                        <li><a href="cv.html" class="nav__cta">View CV <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></li>
                     </ul>
                 </div>
-                <div class="nav__toggle">
-                    <i id="nav-toggle" class="ri-menu-3-line"></i>
-                </div>
+
+                <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-menu" aria-expanded="false">
+                    <i class="ri-menu-3-line" aria-hidden="true"></i>
+                </button>
             </nav>
         </div>
     </header>
-    <!--=================== main ====================-->
-    <main class="main">
+
+    <main id="main">
+
         <!--=================== Hero ====================-->
         <section id="hero" class="hero">
-            <div class="container">
-                <div class="d-grid hero__wrapper">
-                    <div class="hero__content">
-                        <p class="hero__eyebrow">Full-stack software engineering</p>
-                        <h1 class="hero__title">Samad Shukr</h1>
-                        <p class="hero__role">Full-Stack Developer & Software Engineer</p>
-                        <p class="hero__description">I design, develop, and deliver complete digital solutions — from modern web applications and powerful backends to cross-platform mobile apps. Based in Erbil, Kurdistan, Iraq. Available for freelance projects and remote opportunities.</p>
-                        <div class="hero__actions">
-                            <a class="hero__action-primary" href="#project">Explore projects <i class="ri-arrow-down-line" aria-hidden="true"></i></a>
-                            <a class="hero__action-secondary" href="#footer">Get in touch <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                        </div>
+            <div class="container hero__wrapper">
+                <div class="hero__content">
+                    <p class="status"><span class="status__dot" aria-hidden="true"></span> Available for freelance &amp; remote work</p>
+                    <h1 class="hero__title">Samad Shukr</h1>
+                    <p class="hero__role">Full-Stack Developer &amp; Software Engineer</p>
+                    <p class="hero__description">I design, develop, and deliver complete digital solutions — from modern web applications and powerful backends to cross-platform mobile apps. Based in Erbil, Kurdistan, Iraq.</p>
+
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="#projects">View my work <i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+                        <a class="btn btn--ghost" href="#contact">Get in touch <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
                     </div>
-                    <figure class="hero__visual">
-                        <div class="hero__visual-frame" aria-hidden="true"></div>
-                        <img src="assets/img/samad.png" alt="Samad Shukr" class="hero__img">
-                        <figcaption class="hero__visual-caption">
-                            <span>Flutter</span><br><span>Node.js</span><br><span>Laravel</span><br><span>Vue.js</span><br><span>MongoDB</span><br><span>Firebase</span><br><span>SKYRO</span>
-                        </figcaption>
-                    </figure>
-                    <div class="hero__info" aria-label="Experience highlights">
-                        <div class="hero__info-wrapper">
-                            <p class="hero__info-number">6+</p>
-                            <h2 class="hero__info-title">Years hands-on<br>mobile experience</h2>
-                        </div>
-                        <div class="hero__info-wrapper">
-                            <p class="hero__info-number">20+</p>
-                            <h2 class="hero__info-title">Published or contributed apps</h2>
-                        </div>
-                        <div class="hero__info-wrapper">
-                            <p class="hero__info-number">03+</p>
-                            <h2 class="hero__info-title">Companies</h2>
-                        </div>
+
+                    <div class="hero__links">
+                        <ul class="socials" aria-label="Profiles and contact">
+                            <li><a class="social" href="https://www.linkedin.com/in/samad-shukr-34a7491aa" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a></li>
+                            <li><a class="social" href="https://github.com/SamadDev" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="ri-github-fill" aria-hidden="true"></i></a></li>
+                            <li><a class="social" href="mailto:samad.00293265@gmail.com" aria-label="Email"><i class="ri-mail-line" aria-hidden="true"></i></a></li>
+                            <li><a class="social" href="https://wa.me/9647507858839" target="_blank" rel="noreferrer" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a></li>
+                        </ul>
+                        <a class="text-link" href="cv.pdf" download>Download CV <i class="ri-download-line" aria-hidden="true"></i></a>
                     </div>
                 </div>
+
+                <figure class="hero__visual">
+                    <div class="hero__visual-frame" aria-hidden="true"></div>
+                    <img src="assets/img/samad.jpg" alt="Portrait of Samad Shukr" class="hero__img" width="612" height="612" fetchpriority="high">
+                    <figcaption class="hero__caption">
+                        <span>Flutter</span><span>Node.js</span><span>Laravel</span><span>Vue.js</span><span>MongoDB</span><span>Firebase</span>
+                    </figcaption>
+                </figure>
+
+                <dl class="hero__stats" aria-label="Highlights">
+                    <div class="hero__stat">
+                        <dt>Years of hands-on mobile experience</dt>
+                        <dd>6+</dd>
+                    </div>
+                    <div class="hero__stat">
+                        <dt>Published or contributed apps</dt>
+                        <dd>30+</dd>
+                    </div>
+                    <div class="hero__stat">
+                        <dt>Combined store downloads</dt>
+                        <dd>25K+</dd>
+                    </div>
+                    <div class="hero__stat">
+                        <dt>Companies</dt>
+                        <dd>3+</dd>
+                    </div>
+                </dl>
             </div>
         </section>
 
-        <section id="about" class="section about">
+        <!--=================== About ====================-->
+        <section id="about" class="section">
             <div class="container">
-                <div class="section__header">
-                    <h2 class="section__title">About Me</h2>
-                    <span class="section__subtitle">Full-Stack Developer with Flutter mobile expertise.</span>
-                </div>
-                <div class="about__wrapper d-grid">
-                    <div class="about__content">
+                <header class="section__header">
+                    <p class="eyebrow">About me</p>
+                    <h2 class="section__title">Full-stack developer with Flutter mobile expertise</h2>
+                </header>
+
+                <div class="about">
+                    <div class="about__content reveal">
                         <h3 class="about__title">I build complete digital products — from web and backend to mobile.</h3>
-                        <p class="about__description">I've worked in mobile development since 2020, with 6+ years of experience building cross-platform applications. My work spans an early developer internship, IT and mobile development, and ongoing mobile roles with Jiasaz and Dotteck.</p>
-                        <p class="about__description">Alongside Flutter and Dart, I work with Node.js, Express.js, Laravel, Vue.js, MongoDB, Firebase, and Mongoose. I've built or contributed to 20+ published apps across logistics, commerce, real estate, and business.</p>
+                        <p>I've worked in mobile development since 2020, with 6+ years of experience building cross-platform applications. My work spans an early developer internship, IT and mobile development, and mobile roles with Jiasaz and Dotteck.</p>
+                        <p>Alongside Flutter and Dart, I work with Node.js, Express.js, Laravel, Vue.js, MongoDB, Firebase, and Mongoose. I've built or contributed to 30+ published apps across logistics, commerce, real estate, healthcare, and business.</p>
                     </div>
-                    <dl class="about__facts">
+                    <dl class="about__facts reveal">
                         <div class="about__fact">
                             <dt>Experience</dt>
                             <dd>Mobile development since 2020, including Flutter roles at Jiasaz and Dotteck.</dd>
@@ -163,700 +176,592 @@
                         </div>
                         <div class="about__fact">
                             <dt>Product areas</dt>
-                            <dd>Logistics, shipping, commerce, real estate, and business applications.</dd>
+                            <dd>Logistics, shipping, commerce, real estate, pharma, and business applications.</dd>
+                        </div>
+                        <div class="about__fact">
+                            <dt>Location</dt>
+                            <dd>Erbil, Kurdistan Region, Iraq — open to remote and freelance work.</dd>
                         </div>
                     </dl>
                 </div>
             </div>
         </section>
 
-        <section id="skills" class="section skills">
-
+        <!--=================== Services & skills ====================-->
+        <section id="services" class="section section--alt">
             <div class="container">
-                <div class="section__header">
-                    <h2 class="section__title">Skills</h2>
-                    <span class="section__subtitle">Full-stack web, backend, and cross-platform mobile development</span>
+                <header class="section__header">
+                    <p class="eyebrow">Services</p>
+                    <h2 class="section__title">What I can build for you</h2>
+                    <p class="section__lead">From the app on the phone to the API and database behind it.</p>
+                </header>
+
+                <div class="services">
+                    <article class="service reveal">
+                        <span class="service__icon"><i class="ri-smartphone-line" aria-hidden="true"></i></span>
+                        <h3 class="service__title">Mobile apps</h3>
+                        <p class="service__description">Cross-platform iOS and Android apps built with Flutter — from the first screen to release on the App Store and Google Play.</p>
+                        <ul class="chips" aria-label="Mobile skills">
+                            <li><img src="https://cdn.simpleicons.org/flutter/FFFFFF" alt="" width="16" height="16" loading="lazy">Flutter</li>
+                            <li><img src="https://cdn.simpleicons.org/dart/FFFFFF" alt="" width="16" height="16" loading="lazy">Dart</li>
+                            <li><img src="https://cdn.simpleicons.org/firebase/FFFFFF" alt="" width="16" height="16" loading="lazy">Firebase</li>
+                            <li><i class="ri-google-play-fill" aria-hidden="true"></i>Play Console</li>
+                            <li><i class="ri-apple-fill" aria-hidden="true"></i>App Store Connect</li>
+                        </ul>
+                    </article>
+
+                    <article class="service reveal">
+                        <span class="service__icon"><i class="ri-server-line" aria-hidden="true"></i></span>
+                        <h3 class="service__title">Backend &amp; APIs</h3>
+                        <p class="service__description">APIs, databases, and admin systems that power mobile apps and day-to-day business operations.</p>
+                        <ul class="chips" aria-label="Backend skills">
+                            <li><img src="https://cdn.simpleicons.org/nodedotjs/FFFFFF" alt="" width="16" height="16" loading="lazy">Node.js</li>
+                            <li><img src="https://cdn.simpleicons.org/express/FFFFFF" alt="" width="16" height="16" loading="lazy">Express.js</li>
+                            <li><img src="https://cdn.simpleicons.org/laravel/FFFFFF" alt="" width="16" height="16" loading="lazy">Laravel</li>
+                            <li><img src="https://cdn.simpleicons.org/mongodb/FFFFFF" alt="" width="16" height="16" loading="lazy">MongoDB</li>
+                            <li><img src="https://cdn.simpleicons.org/mongoose/FFFFFF" alt="" width="16" height="16" loading="lazy">Mongoose</li>
+                        </ul>
+                    </article>
+
+                    <article class="service reveal">
+                        <span class="service__icon"><i class="ri-layout-line" aria-hidden="true"></i></span>
+                        <h3 class="service__title">Web applications</h3>
+                        <p class="service__description">Web apps and dashboards for managing operations, inventory, and content.</p>
+                        <ul class="chips" aria-label="Web skills">
+                            <li><img src="https://cdn.simpleicons.org/vuedotjs/FFFFFF" alt="" width="16" height="16" loading="lazy">Vue.js</li>
+                            <li><img src="https://cdn.simpleicons.org/laravel/FFFFFF" alt="" width="16" height="16" loading="lazy">Laravel</li>
+                            <li><img src="https://cdn.simpleicons.org/html5/FFFFFF" alt="" width="16" height="16" loading="lazy">HTML5</li>
+                            <li><img src="https://cdn.simpleicons.org/git/FFFFFF" alt="" width="16" height="16" loading="lazy">Git</li>
+                        </ul>
+                    </article>
                 </div>
-
-                <div class="skillsContainer container">
-                    <div class="skill--box skill--box--primary">
-                        <img src="https://cdn.simpleicons.org/flutter/FFFFFF" alt="Flutter" loading="lazy" decoding="async">
-                        <h3>Flutter</h3>
-                    </div>
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/dart/FFFFFF" alt="Dart" loading="lazy" decoding="async">
-                        <h3>Dart</h3>
-                    </div>
-
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/nodedotjs/FFFFFF" alt="Node.js" loading="lazy" decoding="async">
-                        <h3>Node.js</h3>
-                    </div>
-
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/firebase/FFFFFF" alt="Firebase" loading="lazy" decoding="async">
-                        <h3>Firebase</h3>
-                    </div>
-
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/mongodb/FFFFFF" alt="MongoDB" loading="lazy" decoding="async">
-                        <h3>MongoDB</h3>
-                    </div>
-
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/express/FFFFFF" alt="Express.js" loading="lazy" decoding="async">
-                        <h3>Express.js</h3>
-                    </div>
-
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/laravel/FFFFFF" alt="Laravel" loading="lazy" decoding="async">
-                        <h3>Laravel</h3>
-                    </div>
-
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/vuedotjs/FFFFFF" alt="Vue.js" loading="lazy" decoding="async">
-                        <h3>Vue.js</h3>
-                    </div>
-
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/mongoose/FFFFFF" alt="Mongoose" loading="lazy" decoding="async">
-                        <h3>Mongoose</h3>
-                    </div>
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/html5/FFFFFF" alt="HTML5" loading="lazy" decoding="async">
-                        <h3>HTML5</h3>
-                    </div>
-                    <div class="skill--box">
-                        <img src="https://cdn.simpleicons.org/git/FFFFFF" alt="Git" loading="lazy" decoding="async">
-                        <h3>Git</h3>
-                    </div>
-
-                </div>
-
-        </section>
-
-        <!--=================== Qualification ====================-->
-        <section id="qualification" class="section qualification">
-            <div class="container">
-                <div class="section__header">
-                    <h2 class="section__title">Qualification</h2>
-                    <span class="section__subtitle">Experience & Education</span>
-                </div>
-                <!--============== Professional Experience ============-->
-                <div class="qualification__wrapper">
-                    <h3 class="qualification__name">
-                        <i class="ri-briefcase-fill"></i>
-                        Professional Experience
-                    </h3>
-                    <div class="d-grid qualification__content">
-                        <!-- Experience 1-->
-                        <div class="qualification__item">
-                            <h3 class="qualification__title">MOBILE APPLICATION DEVELOPER</h3>
-                            <p class="qualification__description">Completed a Flutter developer internship, contributing to mobile application development.</p>
-                            <span class="qualification__date">1-7-2020 - 1-10-2020</span>
-                        </div>
-                        <!-- Experience 2-->
-                        <div class="qualification__item">
-                            <h3 class="qualification__title">IT & MOBILE DEVELOPER</h3>
-                            <p class="qualification__description">Provided IT support, managed the company website, and developed its mobile application.</p>
-                            <span class="qualification__date">1-6-2021 - 1-10-2021</span>
-                        </div>
-                        <!-- Experience 3-->
-                        <div class="qualification__item">
-                            <h3 class="qualification__title">MOBILE APPLICATION DEVELOPER</h3>
-                            <p class="qualification__description">Developing Flutter mobile applications at Jiasaz.</p>
-                            <span class="qualification__date">1-12-2022 - Present</span>
-                        </div>
-                        <!-- Experience 4-->
-                        <div class="qualification__item">
-                            <h3 class="qualification__title">MOBILE APPLICATION DEVELOPER</h3>
-                            <p class="qualification__description">Building mobile applications for Dotteck remotely on a part-time basis.</p>
-                            <span class="qualification__date">1-2-2024 - 7-2026</span>
-                        </div>
-                    </div>
-                </div>
-                <!--============== Education ============-->
-                <div class="qualification__wrapper">
-                    <h3 class="qualification__name">
-                        <i class="ri-booklet-fill"></i>
-                        Education
-                    </h3>
-                    <div class="d-grid qualification__content">
-                        <!-- Education 1-->
-
-                        <!-- Education 2-->
-                        <!-- <div class="qualification__item">
-                                <h3 class="qualification__title">school education</h3>
-                                <p class="qualification__description"> equipped with foundational knowledge and skills
-                                    to pursue future endeavors..</p>
-                                <span class="qualification__date">2014 - 2016</span>
-                            </div> -->
-                        <!-- Education 3-->
-                        <div class="qualification__item">
-                            <h3 class="qualification__title">Software Engineer</h3>
-                            <p class="qualification__description">Software engineering studies from 2017 to 2021.</p>
-                            <span class="qualification__date">2017 - 2021</span>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </section>
 
         <!--=================== Projects ====================-->
-        <section id="project" class="section project">
+        <section id="projects" class="section">
             <div class="container">
-                <div class="section__header">
-                    <h2 class="section__title">Projects</h2>
-                    <span class="section__subtitle">My recent work</span>
-                </div>
-                <div class="d-grid project__wrapper project__all-wrapper" id="project-card-grid">
+                <header class="section__header">
+                    <p class="eyebrow">Projects</p>
+                    <h2 class="section__title">Featured work</h2>
+                    <p class="section__lead">A selection of products I built across mobile and backend.</p>
+                </header>
 
-                    <!--============== project 1 =============-->
-                    <div class="project__content project__app-card" data-downloads="1000">
-                        <div class="zstack">
-                            <img src="assets/img/e_banner.png" alt="Eagle Express" class="project__img">
-                            <img src="assets/img/eagle.png" alt="Eagle Express" class="project__icon">
+                <div class="featured">
+                    <article class="feature reveal">
+                        <div class="feature__media">
+                            <img class="feature__banner" src="assets/img/e_banner.png" alt="" loading="lazy" width="512" height="250">
+                            <img class="feature__icon" src="assets/img/eagle.png" alt="Eagle Express logo" loading="lazy" width="64" height="64">
                         </div>
-                        <div class="project__app-mark"><span>Featured</span></div>
-                        <div class="project__card-content">
-                            <h3 class="project__title">Eagle Express</h3>
-                            <p class="project__app-downloads">1K+ downloads</p>
-                            <p class="project__description project__app-description">A shopping and shipping app built with Flutter and Node.js for efficient e-commerce and cargo management.</p>
-                            <div class="project__stores">
-                                <a href="https://apps.apple.com/us/app/eagle-express-iq/id6450153753" class="project__app-link" target="_blank" rel="noreferrer">App Store <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                                <a href="https://play.google.com/store/apps/details?id=com.eagleexpressiq.net" class="project__app-link" target="_blank" rel="noreferrer">Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
+                        <div class="feature__body">
+                            <p class="feature__meta">E-commerce &amp; shipping · 1K+ downloads</p>
+                            <h3 class="feature__title">Eagle Express</h3>
+                            <p class="feature__description">A shopping and shipping app for efficient e-commerce and cargo management.</p>
+                            <ul class="tags"><li>Flutter</li><li>Node.js</li></ul>
+                            <div class="store-links">
+                                <a href="https://apps.apple.com/us/app/eagle-express-iq/id6450153753" target="_blank" rel="noreferrer"><i class="ri-apple-fill" aria-hidden="true"></i> App Store</a>
+                                <a href="https://play.google.com/store/apps/details?id=com.eagleexpressiq.net" target="_blank" rel="noreferrer"><i class="ri-google-play-fill" aria-hidden="true"></i> Google Play</a>
                             </div>
                         </div>
-                    </div>
-                    <!--============== project 2 =============-->
-                    <div class="project__content project__app-card" data-downloads="100">
-                        <div class="zstack">
-                            <img src="assets/img/r_banner.png" alt="Rasalmal" class="project__img">
-                            <img src="assets/img/rasalmal.png" alt="Rasalmal" class="project__icon">
+                    </article>
+
+                    <article class="feature reveal">
+                        <div class="feature__media">
+                            <img class="feature__banner" src="assets/img/r_banner.png" alt="" loading="lazy" width="512" height="250">
+                            <img class="feature__icon" src="assets/img/rasalmal.png" alt="Rasalmal logo" loading="lazy" width="64" height="64">
                         </div>
-                        <div class="project__app-mark"><span>Featured</span></div>
-                        <div class="project__card-content">
-                            <h3 class="project__title">Rasalmal</h3>
-                            <p class="project__app-downloads">100+ downloads</p>
-                            <p class="project__description project__app-description">A real estate app built with Flutter for property listings and transactions in Kurdistan Region.</p>
-                            <div class="project__stores">
-                                <a href="https://apps.apple.com/app/id1551353775" class="project__app-link" target="_blank" rel="noreferrer">App Store <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                                <a href="https://play.google.com/store/apps/details?id=smartvisionrasalmal.raasalmal.com" class="project__app-link" target="_blank" rel="noreferrer">Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
+                        <div class="feature__body">
+                            <p class="feature__meta">Real estate · 100+ downloads</p>
+                            <h3 class="feature__title">Rasalmal</h3>
+                            <p class="feature__description">A real estate app for property listings and transactions in the Kurdistan Region.</p>
+                            <ul class="tags"><li>Flutter</li></ul>
+                            <div class="store-links">
+                                <a href="https://apps.apple.com/app/id1551353775" target="_blank" rel="noreferrer"><i class="ri-apple-fill" aria-hidden="true"></i> App Store</a>
+                                <a href="https://play.google.com/store/apps/details?id=smartvisionrasalmal.raasalmal.com" target="_blank" rel="noreferrer"><i class="ri-google-play-fill" aria-hidden="true"></i> Google Play</a>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
-                    <!--============== project 3 =============-->
-                    <div class="project__content project__app-card" data-downloads="100">
-                        <div class="zstack">
-                            <img src="assets/img/m_banner.png" alt="Mandubi" class="project__img">
-                            <img src="assets/img/mandubi.png" alt="Mandubi" class="project__icon">
+                    <article class="feature reveal">
+                        <div class="feature__media">
+                            <img class="feature__banner" src="assets/img/m_banner.png" alt="" loading="lazy" width="512" height="250">
+                            <img class="feature__icon" src="assets/img/mandubi.png" alt="Mandubi logo" loading="lazy" width="64" height="64">
                         </div>
-                        <div class="project__app-mark"><span>Featured</span></div>
-                        <div class="project__card-content">
-                            <h3 class="project__title">Mandubi</h3>
-                            <p class="project__app-downloads">100+ downloads</p>
-                            <p class="project__description project__app-description">A SaaS web application built with Node.js and Laravel for pharmaceutical business management.</p>
-                            <div class="project__stores">
-                                <a href="https://apps.apple.com/app/id1551353775" class="project__app-link" target="_blank" rel="noreferrer">App Store <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                                <a href="https://play.google.com/store/apps/details?id=com.medicalsale.sass" class="project__app-link" target="_blank" rel="noreferrer">Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
+                        <div class="feature__body">
+                            <p class="feature__meta">Pharma SaaS · 100+ downloads</p>
+                            <h3 class="feature__title">Mandubi</h3>
+                            <p class="feature__description">A SaaS application for pharmaceutical business management.</p>
+                            <ul class="tags"><li>Node.js</li><li>Laravel</li></ul>
+                            <div class="store-links">
+                                <a href="https://play.google.com/store/apps/details?id=com.medicalsale.sass" target="_blank" rel="noreferrer"><i class="ri-google-play-fill" aria-hidden="true"></i> Google Play</a>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
-                    <!--============== project 4 =============-->
-                    <div class="project__content project__app-card" data-downloads="100">
-                        <div class="zstack">
-                            <img src="assets/img/k_banner.png" alt="Kal" class="project__img">
-                            <img src="assets/img/kall.png" alt="Kal" class="project__icon">
+                    <article class="feature reveal">
+                        <div class="feature__media">
+                            <img class="feature__banner" src="assets/img/k_banner.png" alt="" loading="lazy" width="1024" height="500">
+                            <img class="feature__icon" src="assets/img/kall.png" alt="Kal Co logo" loading="lazy" width="64" height="64">
                         </div>
-                        <div class="project__app-mark"><span>Published</span></div>
-                        <h3 class="project__title">Kal Co</h3>
-                            <p class="project__app-downloads">100+ downloads</p>
-                        <p class="project__app-publisher">Kardokh Hussein</p>
-                        <p class="project__description project__app-description">A general trading platform built with Flutter and Node.js for international cargo documentation and tracking.</p>
-
-                        </a>
-                        <div>
-                            <a href="https://apps.apple.com/us/app/kal-co/id6504160498" class="project__app-link" target="_blank" rel="noreferrer">App Store <i class="ri-external-link-line" aria-hidden="true"></i></a>
-
-                            <a href='https://play.google.com/store/apps/details?id=com.dottech.kalcargo'
-                                class="project__app-link" target="_blank" rel="noreferrer">Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-
+                        <div class="feature__body">
+                            <p class="feature__meta">Trading &amp; cargo · 100+ downloads</p>
+                            <h3 class="feature__title">Kal Co</h3>
+                            <p class="feature__description">A general trading platform for international cargo documentation and tracking.</p>
+                            <ul class="tags"><li>Flutter</li><li>Node.js</li></ul>
+                            <div class="store-links">
+                                <a href="https://apps.apple.com/us/app/kal-co/id6504160498" target="_blank" rel="noreferrer"><i class="ri-apple-fill" aria-hidden="true"></i> App Store</a>
+                                <a href="https://play.google.com/store/apps/details?id=com.dottech.kalcargo" target="_blank" rel="noreferrer"><i class="ri-google-play-fill" aria-hidden="true"></i> Google Play</a>
+                            </div>
                         </div>
+                    </article>
 
-                    </div>
-
-                    <!--============== project 4 =============-->
-                    <div class="project__content project__app-card" data-downloads="10">
-                        <div class="zstack">
-                            <img src="assets/img/w_banner.png" alt="ۆڵپی" class="project__img">
-                            <img src="assets/img/walpy.jpg" alt="Agency Website" class="project__icon">
+                    <article class="feature reveal">
+                        <div class="feature__media">
+                            <img class="feature__banner" src="assets/img/o_banner.png" alt="" loading="lazy" width="1024" height="500">
+                            <img class="feature__icon" src="assets/img/logo.png" alt="O2 logo" loading="lazy" width="64" height="64">
                         </div>
-                        <div class="project__app-mark"><span>Built</span></div>
-                        <h3 class="project__title">wallpy</h3>
-                            <p class="project__app-downloads">10+ downloads</p>
-                        <p class="project__app-publisher">Smart vision IQ</p>
-                        <p class="project__description project__app-description">A gallery and portfolio platform built with Vue.js for showcasing images, videos, and client quotes.</p>
-
-                        </a>
-                        <div>
-
-                            <a href="https://play.google.com/store/apps/details?id=com.wallpy.applications" class="project__app-link" target="_blank" rel="noreferrer">Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-
+                        <div class="feature__body">
+                            <p class="feature__meta">Inventory management · Private</p>
+                            <h3 class="feature__title">O2</h3>
+                            <p class="feature__description">A private inventory and management system for administrators and store users.</p>
+                            <ul class="tags"><li>Flutter</li><li>Node.js</li></ul>
+                            <p class="store-links store-links--note"><i class="ri-lock-line" aria-hidden="true"></i> Private client system</p>
                         </div>
+                    </article>
 
-                    </div>
-
-                    <!--============== project 5 =============-->
-                    <div class="project__content project__app-card" data-downloads="100">
-                        <div class="zstack">
-                            <img src="assets/img/f_banner.png" alt="Futian" class="project__img">
-                            <img src="assets/img/futian.png" alt="Futian" class="project__icon">
+                    <article class="feature reveal">
+                        <div class="feature__media">
+                            <img class="feature__banner" src="assets/img/mo_banner.jpg" alt="" loading="lazy" width="1024" height="683">
+                            <img class="feature__icon" src="assets/img/molida.png" alt="Molida logo" loading="lazy" width="64" height="64">
                         </div>
-                        <div class="project__app-mark"><span>Published</span></div>
-                        <h3 class="project__title">Futian</h3>
-                            <p class="project__app-downloads">100+ downloads</p>
-                        <p class="project__app-publisher">Kardokh Hussein</p>
-                        <p class="project__description project__app-description">A shipment app from Futian.</p>
-
-                        </a>
-                        <div>
-                            <a href="https://apps.apple.com/us/app/futian/id6448665449" class="project__app-link" target="_blank" rel="noreferrer">App Store <i class="ri-external-link-line" aria-hidden="true"></i></a>
-
-                            <a href='https://play.google.com/store/apps/details?id=com.kardo.futian'
-                                class="project__app-link" target="_blank" rel="noreferrer">Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-
+                        <div class="feature__body">
+                            <p class="feature__meta">Business management · Private</p>
+                            <h3 class="feature__title">Molida</h3>
+                            <p class="feature__description">A private business management system that helps owners and employees streamline operations.</p>
+                            <ul class="tags"><li>Flutter</li><li>Node.js</li></ul>
+                            <p class="store-links store-links--note"><i class="ri-lock-line" aria-hidden="true"></i> Private client system</p>
                         </div>
-
-                    </div>
-
-                    <!--============== project 4 =============-->
-                    <div class="project__content project__app-card" data-downloads="">
-                        <div class="zstack">
-                            <img src="assets/img/o_banner.png" alt="O2" class="project__img">
-                            <img src="assets/img/logo.png" alt="O2" class="project__icon">
-                        </div>
-                        <div class="project__app-mark"><span>Featured</span></div>
-                        <h3 class="project__title">O2</h3>
-                        <p class="project__description project__app-description">A private inventory and management system built with Flutter and Node.js for administrators and store users.</p>
-
-                        </a>
-                        <div>
-
-<!-- 
-                            <a href="https://apps.apple.com/app/id1551353775" class="storeLink"><img
-                                    src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1276560000&h=7e7b68fad19738b5649a1bfb78ff46e9"
-                                    alt="Download on the App Store"></a>
-
-                            <a href='https://play.google.com/store/apps/details?id=com.stagescycling.stages'
-                                class="storeLink"><img alt='Get it on Google Play'
-                                    src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'
-                                    style="--width: 128%" ; /></a> -->
-
-                        </div>
-                 
-
-                    </div>
-                    <!--============== project 4 =============-->
-                    <div class="project__content project__app-card" data-downloads="">
-                        <div class="zstack">
-                            <img src="assets/img/mo_banner.png" alt="Molida" class="project__img">
-                            <img src="assets/img/molida.png" alt="Molida" class="project__icon">
-                        </div>
-                        <div class="project__app-mark"><span>Featured</span></div>
-                        <h3 class="project__title">Molida</h3>
-                        <p class="project__description project__app-description">A private business management system built with Flutter and Node.js for business owners and employees to streamline operations.</p>
-
-                        </a>
-                        <div>
-
-<!-- 
-                            <a href="https://apps.apple.com/app/id1551353775" class="storeLink"><img
-                                    src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1276560000&h=7e7b68fad19738b5649a1bfb78ff46e9"
-                                    alt="Download on the App Store"></a>
-
-                            <a href='https://play.google.com/store/apps/details?id=com.stagescycling.stages'
-                                class="storeLink"><img alt='Get it on Google Play'
-                                    src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'
-                                    style="--width: 128%" ; /></a> -->
-
-                        </div>
-                 
-
-                    </div>
-
-                       <!--============== project 4 =============-->
-                       <div class="project__content project__app-card" data-downloads="10" data-company="London Glass" data-focus="Building &amp; glass — company listing app">
-                        <div class="zstack">
-                            <img src="assets/img/l_banner.png" alt="London Glass" class="project__img">
-                            <img src="assets/img/london.jpg" alt="London Glass" class="project__icon">
-                        </div>
-                        <div class="project__app-mark"><span>Built</span></div>
-                        <h3 class="project__title">London Glass</h3>
-                            <p class="project__app-downloads">10+ downloads</p>
-                        <p class="project__app-publisher">Smart vision IQ</p>
-                        <p class="project__description project__app-description">The listing highlights London Glass's highly qualified experts.</p>
-
-                        </a>
-                        <div>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.smartvision.london_glass" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-
-<!-- 
-                            <a href="https://apps.apple.com/app/id1551353775" class="storeLink"><img
-                                    src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1276560000&h=7e7b68fad19738b5649a1bfb78ff46e9"
-                                    alt="Download on the App Store"></a>
-
-                            <a href='https://play.google.com/store/apps/details?id=com.stagescycling.stages'
-                                class="storeLink"><img alt='Get it on Google Play'
-                                    src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'
-                                    style="--width: 128%" ; /></a> -->
-
-                        </div>
+                    </article>
                 </div>
-                <div class="project__app-section">
-                    <div class="d-grid project__wrapper project__app-wrapper">
-                        <article class="project__content project__app-card" data-downloads="5000" data-company="Wzari" data-focus="Education — practice questions for grade 12 students">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Wzari</h3>
-                            <p class="project__app-downloads">5K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/rvgjsb_wiJyqQMIYYyI7UhgGPcKxx76lxbVqYtvlT2BQlbdNoPqpi3R_KD5W46KDku1sQDvQhBJAe4SWVeyi4w=w240-h480-rw" alt="Wzari app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Smart vision IQ</p>
-                            <p class="project__description project__app-description">Practice questions for grade 12 students.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.quiz.studentquiz.quiz_student" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="10000" data-company="Box Cargo" data-focus="Cargo &amp; freight services">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Box Cargo</h3>
-                            <p class="project__app-downloads">10K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/e6GTXji4GeYwWhVPziK2-wTks-pghWVvKL738PKUSy6EBa_rpIABHwvHM6c0MQCTrYCN-wLixyoFus2DKae6sg=w240-h480-rw" alt="Box Cargo app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">A cargo tracking and freight management app built with Flutter for monitoring shipments and delivery status.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.box.logisticcargo" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="50" data-company="Dalen Logistics" data-focus="International logistics &amp; delivery">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Dalen Logistics</h3>
-                            <p class="project__app-downloads">50+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/C72r8L92L5Fb9jMf-fIzuy3-US5_UlSlCqFW5jRZn7San-M_9Br-v8mInuAaGu5RTIBDs0BzHGaFvVaBe2ckvg=w240-h480-rw" alt="Dalen Logistics app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">International logistics management platform built with Node.js for fast and affordable delivery services across Iraq and Kurdistan.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.dalenLogistic" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="1000" data-company="AKQ Logistic" data-focus="Cargo &amp; freight services">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">AKQ Logistic</h3>
-                            <p class="project__app-downloads">1K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/mfXTNedS3ejIwaNOXo2P1hf5N4-_s8wZpEVcmenodFGO7oUMPv2bXSh0tvzw2wQQUxKfQqYsa95zxGXwx3J4NVc=w240-h480-rw" alt="AKQ Logistic app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">A cargo tracking and freight management app built with Flutter for monitoring shipments and delivery status.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.newaqkcargo.cargoapp" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="5000" data-company="Wadian Alharir" data-focus="General transportation &amp; logistics">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Wadian alharir</h3>
-                            <p class="project__app-downloads">5K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/gcjlqFWygAe-3qbyk3_coGwbAaiGq3cxr6a_7twK4Fax4XZ7_30qqaGcBR-Wv-Fi5dwv90JDNpXsHrnOBy8VlQ=w240-h480-rw" alt="Wadian alharir app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">General transportation and logistics services.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.wadialharir.newcargoapp" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="10" data-company="Alamoodac" data-focus="Retail — a complete shopping destination">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Alamoodac</h3>
-                            <p class="project__app-downloads">10+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/kUQAumzYwluyc7RRsuY5EyR0AG09WbFg61azXfAo_t4Z7DMTdHnulJ4ej4VkbmTuMqhv4zjZw7bOkv5QyKrZUg=w240-h480-rw" alt="Alamoodac app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">A complete shopping destination.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.alamoodac.market" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="10" data-company="Golden Speed" data-focus="Cargo shipment tracking &amp; booking">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Golden Speed</h3>
-                            <p class="project__app-downloads">10+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/Dzbgp1VUYSXiLtjnjgwDHna2WeSkisxkWjdykiKvG5rihF91Kna5oo7YEDlSukNZJfM1fidO6hOQ34NhZ50V7Q=w240-h480-rw" alt="Golden Speed app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">A shipment tracking and booking app built with Flutter for efficient cargo and freight management.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.goldenspeed.jiasaz" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="1000" data-company="IBS Cargo" data-focus="All-in-one logistics solution">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">IBS Cargo</h3>
-                            <p class="project__app-downloads">1K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/7jNwqc3_8uRgt1hHnm77MVWJrMSsU_JsZRw9nYl0S3od1aoOfhYbEXZPV-rGk74dY7G3YXKZnSGUO91XO6hraA=w240-h480-rw" alt="IBS Cargo app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">An all-in-one logistics solution.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.iraqBridgeibs.cargoapp" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="1000" data-company="Master Cargo" data-focus="Cargo — shipment services app">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Master Cargo</h3>
-                            <p class="project__app-downloads">1K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/auPd1DOBA2Y7OM0xeScxwLkYkyKhuv2E4S3yhcncOXYJXmrE-9hgcTB8OzlYCP-Ldp5pzCQemOznBMpw79pGQQ=w240-h480-rw" alt="Master Cargo app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">A mobile app for cargo services.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.masterCargo.cargo" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="10" data-company="Mihan Jobseeker" data-focus="Jobs &amp; training — CV and opportunities">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Built</span></div>
-                            <h3 class="project__title">Mihan Jobseeker</h3>
-                            <p class="project__app-downloads">10+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/7H0FEF7D42c9YJCdGgjPeT9t-hyVj0dibaG_eVZR2hrKgOcVjsbI2z3KIQe_zBopq7jVCiob592UWswH6qaXbQ=w240-h480-rw" alt="Mihan Jobseeker app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Dwrandaz</p>
-                            <p class="project__description project__app-description">Create a CV and explore job and training opportunities.</p>
-                            <a class="project__app-link" href="https://apps.apple.com/in/app/mihan-jobseeker/id6778156286" target="_blank" rel="noreferrer">View on App Store <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.mihan.mihanjobseeker" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        
-                        <article class="project__content project__app-card" data-downloads="10" data-company="Active Pharma" data-focus="Pharmaceuticals — company app for an Iraqi business">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Worked on</span></div>
-                            <h3 class="project__title">Active Pharma</h3>
-                            <p class="project__app-downloads">10+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/lKnOH96iIVFTXqS4g-Q6bjXjdRAcETDhK2jf0vC59BTfWyfm98ebo6EPVEVW977zDdacWZAZaNQhJGIUCxN8=w240-h480-rw" alt="Active Pharma app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">Company information and pharmaceutical business app built with Flutter for Iraqi pharmaceutical company Active Pharma.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.activepharma.app" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        
-                        <article class="project__content project__app-card" data-downloads="1">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Worked on</span></div>
-                            <h3 class="project__title">Middleton Field</h3>
-                            <p class="project__app-downloads">1+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/NkgKsJN-YYdXhZmN9kunW_S0x85Nk9U4dtOstROgDbVkJL2BHGBGy1beH_POkanq-IfeRfEN3AZf8XxQft_-=w240-h480-rw" alt="Middleton Field app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">Manage field-team calls, orders, targets, and expenses, including offline.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.jiasaz.middleton" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        
-                        <article class="project__content project__app-card" data-downloads="100" data-company="Doctor Pharma (DPH)" data-focus="Pharmaceuticals — company app in Kurdistan region">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Worked on</span></div>
-                            <h3 class="project__title">Doctor Pharma</h3>
-                            <p class="project__app-downloads">100+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/ewZtl_XXndkiqCQoYR00q6Not8jB1ou_uQgSycNNKk2XeHBVJlHcx9R-Ajqd-V0hXDL65SsJxZ1bfGm85gZg=w240-h480-rw" alt="Doctor Pharma app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">Company app for DPH, a pharmaceutical business in Iraq's Kurdistan region.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.jiasaz.doctorpharma" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="1000" data-company="Vera Health" data-focus="Pharmaceuticals — company app based in Erbil">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Worked on</span></div>
-                            <h3 class="project__title">Vera Health</h3>
-                            <p class="project__app-downloads">1K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/IK5msHx5WRm2AEKWLRAiJmX_--HRdivzjukeRm95pUBc0ZuYBG_9Vog7P7vRR9YXGyBy9IgnZIfx8NVIv3MagA=w240-h480-rw" alt="Vera Health app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">Company app for VERA Health, a pharmaceutical business based in Erbil.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.jiasaz.verahealth" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="50" data-company="Arch Star" data-focus="Logistics services">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Worked on</span></div>
-                            <h3 class="project__title">Arch Star</h3>
-                            <p class="project__app-downloads">50+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/qdufoRXgfW27JwePGuCdDyZE6OiYTegEErQUpCrJiwdKnLl4FPMzLNskGCZ1oXr3tAD6OQecrzZ5Jkht29b71Q=w240-h480-rw" alt="Arch Star app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Jiasaz Company</p>
-                            <p class="project__description project__app-description">Logistics services from Arch Star.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.archstar.logistics" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        
-                        
-                        
-                        <article class="project__content project__app-card" data-downloads="100" data-company="Oneteam HRIS" data-focus="Human resources — official HR app">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Oneteam HRIS</h3>
-                            <p class="project__app-downloads">100+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/oQoCpVM0Unlq3TKhVEtxTQtQcwFj72MHv14s2vW0bkQripySPzn_YublzNakdss7GTvKu5LYSdcu0ikndZAl=w240-h480-rw" alt="Oneteam HRIS app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Official human resources app.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.focusoneteam.oneteamhrs" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="100" data-company="Mr.Logistic" data-focus="Global cargo shipping from Iraq">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Mr.Logistic</h3>
-                            <p class="project__app-downloads">100+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/xSSiPRE0rsT6paE1gsalasTkp5GpEb4c4pQrMP0aYZ534csjlbSHdoJT2RE2f5477N5vD-jhCcMr7A-ihwFp7w=w240-h480-rw" alt="Mr.Logistic app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Global cargo shipping from Iraq.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.mrlogistic.cargoapp" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="50" data-company="Beginner Co" data-focus="Cargo services">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Beginner Co</h3>
-                            <p class="project__app-downloads">50+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/vn_1-v-Pqlo3dkfgxNgYBsvI8P4Unl1rC6xH1LrLkT05AZELwAHoEaKK3_ajCYMl_oQAa2AVycuCO4zLAGCWwA=w240-h480-rw" alt="Beginner Co app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Cargo services from a leading cargo company.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.beginnerco.cargo" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="50" data-company="Amool" data-focus="Complete cargo solution">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Amool</h3>
-                            <p class="project__app-downloads">50+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/7maWymCiRTvgzQfnhOS2ySvtuXbIRtiz4SoXmJVQBUq-VnDg-IlnVFHReIE04QY-eD-il5aHdxHcl5apJbvLig=w240-h480-rw" alt="Amool app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">A complete cargo solution.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.dottechcargo.amoolcargo" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="1000" data-company="DOTHawala" data-focus="Finance — daily transactions for customers &amp; suppliers">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">DOTHawala</h3>
-                            <p class="project__app-downloads">1K+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/tSPsS8hhCeBEw8WALGC2hJV5sTcTZ4CBlLks66qmOr5O5iFb8O8w72Ba5OcxpBXePVUpdxshEz6omWGIC1_9d8c=w240-h480-rw" alt="DOTHawala app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Lets customers and suppliers check daily transactions.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.kardo.exchange" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="50" data-company="Bana Co" data-focus="Cargo services — Bana Group">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Bana Co</h3>
-                            <p class="project__app-downloads">50+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/M9Aop9FoYaN-NtaiFLbgt9eVgFZ2JnKgMrPttUD5W7Qy1pcbqvkzMs0JQDOZRQdJsBI-Oi1qvqSTQDZcg9JU=w240-h480-rw" alt="Bana Co app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Cargo services from Bana Group.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.banagroup.cargo" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="5" data-company="Ams Co" data-focus="Cargo transportation to Dubai">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Ams Co</h3>
-                            <p class="project__app-downloads">5+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/FT_cB54HPo1_jrvn8UgakenwqJmUnocsFYKYiFtluBtj8WLWgiWGjcmj1KpYTXJpQWCpCWGh-wEFFDqcYzCtBA=w240-h480-rw" alt="Ams Co app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Cargo transportation to Dubai.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.ams.cargoapp" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="5" data-company="Asna" data-focus="Cargo &amp; logistics — mobile app">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Asna</h3>
-                            <p class="project__app-downloads">5+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/3bY4BY5edsG9JTuP-YRGd6nejXJYNCmq7dUIE42a59MCY233aSRpV2ZUb7VonWqkOOzcCISusUrCz9Tvpc-e=w240-h480-rw" alt="Asna app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Cargo and logistics app.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.dottech.asna" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                        <article class="project__content project__app-card" data-downloads="10" data-company="Shkar Co" data-focus="Cargo services">
-                            <div class="project__app-mark"><i class="ri-google-play-fill" aria-hidden="true"></i><span>Published</span></div>
-                            <h3 class="project__title">Shkar Co</h3>
-                            <p class="project__app-downloads">10+ downloads</p>
-                            <img class="project__app-image project__app-image--logo" src="https://play-lh.googleusercontent.com/rx6haVtvkq4SdClhEPmfStBtJUa6MyXsC2_nhxhLZ35IoVKDci-vPRCsR_CM4EjrL4Jiz8-0WmwgZM3VYKGxww=w240-h480-rw" alt="Shkar Co app logo" loading="lazy" decoding="async">
-                            <p class="project__app-publisher">Kardokh Hussein</p>
-                            <p class="project__description project__app-description">Cargo services from Shkar Co.</p>
-                            <a class="project__app-link" href="https://play.google.com/store/apps/details?id=com.shkarco.cargo" target="_blank" rel="noreferrer">View on Google Play <i class="ri-external-link-line" aria-hidden="true"></i></a>
-                        </article>
-                    </div>
-                </div>
-                    <button class="project__content project__app-card project__show-more" type="button" aria-controls="project-card-grid" aria-expanded="false">
-                        <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
-                        <span>Show more projects</span>
-                    </button>
 
-            </div>
-        </section>
+                <!--============== All apps ============-->
+                <div class="apps" id="apps">
+                    <div class="apps__head">
+                        <div>
+                            <h3 class="apps__title">More apps</h3>
+                            <p class="apps__lead">Apps I built, worked on, or published — sorted by downloads.</p>
+                        </div>
+                        <div class="filters" role="group" aria-label="Filter apps by role">
+                            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All <span class="filter__count"></span></button>
+                            <button class="filter" type="button" data-filter="built" aria-pressed="false">Built <span class="filter__count"></span></button>
+                            <button class="filter" type="button" data-filter="worked" aria-pressed="false">Worked on <span class="filter__count"></span></button>
+                            <button class="filter" type="button" data-filter="published" aria-pressed="false">Published <span class="filter__count"></span></button>
+                        </div>
+                    </div>
 
-        
-
-        <section id="project-logos" class="section project-logos">
-            <div class="container">
-                <div class="section__header">
-                    <h2 class="section__title">Apps</h2>
-                    <span class="section__subtitle">Companies and apps — built, worked on, and published</span>
-                </div>
-                <div class="project-logo-grid" id="project-logo-grid" aria-label="All apps"></div>
-            </div>
-        </section>
-
-    </main>
-    <!--=================== Blog ====================-->
-    <section id="blog" class="section blog">
-        <div class="container">
-            <div class="section__header">
-                <h2 class="section__title">Blog</h2>
-                <span class="section__subtitle">Insights and tutorials from a Full-Stack Developer</span>
-            </div>
-            <div class="d-grid blog__wrapper">
-                <!-- Blog post 1 -->
-                <div class="blog__card">
-                    <div class="blog__img">
-                        <img src="assets/img/e_banner.png" alt="Eagle Express Blog" loading="lazy" decoding="async">
-                    </div>
-                    <div class="blog__content">
-                        <span class="blog__date">January 2024</span>
-                        <h3 class="blog__title">Why I Chose Full-Stack Over Mobile-Only Development</h3>
-                        <p class="blog__description">A personal reflection on shifting focus from mobile apps to complete digital solutions, and how this benefits my clients in Erbil and beyond.</p>
-                        <a class="blog__read-more" href="#">Read More <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-                    </div>
-                </div>
-                <!-- Blog post 2 -->
-                <div class="blog__card">
-                    <div class="blog__img">
-                        <img src="assets/img/r_banner.png" alt="Rasmal Blog" loading="lazy" decoding="async">
-                    </div>
-                    <div class="blog__content">
-                        <span class="blog__date">February 2024</span>
-                        <h3 class="blog__title">Building Scalable Backend APIs with Laravel and Node.js</h3>
-                        <p class="blog__description">Key lessons from building complete software solutions, from database design to API security and deployment.</p>
-                        <a class="blog__read-more" href="#">Read More <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-                    </div>
-                </div>
-                <!-- Blog post 3 -->
-                <div class="blog__card">
-                    <div class="blog__img">
-                        <img src="assets/img/m_banner.png" alt="Mandubi Blog" loading="lazy" decoding="async">
-                    </div>
-                    <div class="blog__content">
-                        <span class="blog__date">March 2024</span>
-                        <h3 class="blog__title">Flutter vs React Native: A Full-Stack Developer's Perspective</h3>
-                        <p class="blog__description">Comparing cross-platform frameworks from the perspective of someone who works with both mobile and web backends.</p>
-                        <a class="blog__read-more" href="#">Read More <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!--=================== footer ====================-->
-    <footer id="footer" class="foter">
-        <div class="container">
-            <div class="d-grid footer__wrapper">
-                <div class="footer__content">
-                    <h4 class="footer__title">More</h4>
-                    <ul class="footer__social-list">
-                        <li class="footer__social-item">
-                            <a href="https://www.linkedin.com/in/samad-shukr-34a7491aa" class="footer__social-link" aria-label="LinkedIn">
-                                <i class="ri-linkedin-fill" aria-hidden="true"></i>
-                            </a>
+                    <ul class="app-grid" id="app-grid">
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/e6GTXji4GeYwWhVPziK2-wTks-pghWVvKL738PKUSy6EBa_rpIABHwvHM6c0MQCTrYCN-wLixyoFus2DKae6sg=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Box Cargo <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 10K+ downloads</p>
+                                <p class="app__description">Cargo tracking and freight management for monitoring shipments and delivery status.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.box.logisticcargo" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
                         </li>
-                        <!-- <li class="footer__social-item">
-                            <a href="https://www.instagram.com" class="footer__social-link">
-                                <i class="ri-instagram-fill"></i>
-                            </a>
-                        </li> -->
-                        <li class="footer__social-item">
-                            <a href="https://github.com/SamadDev" class="footer__social-link" aria-label="GitHub">
-                                <i class="ri-github-fill" aria-hidden="true"></i>
-                            </a>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/rvgjsb_wiJyqQMIYYyI7UhgGPcKxx76lxbVqYtvlT2BQlbdNoPqpi3R_KD5W46KDku1sQDvQhBJAe4SWVeyi4w=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Wzari <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Smart Vision IQ · 5K+ downloads</p>
+                                <p class="app__description">Practice questions for grade 12 students.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.quiz.studentquiz.quiz_student" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/gcjlqFWygAe-3qbyk3_coGwbAaiGq3cxr6a_7twK4Fax4XZ7_30qqaGcBR-Wv-Fi5dwv90JDNpXsHrnOBy8VlQ=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Wadian Alharir <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 5K+ downloads</p>
+                                <p class="app__description">General transportation and logistics services.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.wadialharir.newcargoapp" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/mfXTNedS3ejIwaNOXo2P1hf5N4-_s8wZpEVcmenodFGO7oUMPv2bXSh0tvzw2wQQUxKfQqYsa95zxGXwx3J4NVc=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">AKQ Logistic <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 1K+ downloads</p>
+                                <p class="app__description">Cargo tracking and freight management for monitoring shipments and delivery status.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.newaqkcargo.cargoapp" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/7jNwqc3_8uRgt1hHnm77MVWJrMSsU_JsZRw9nYl0S3od1aoOfhYbEXZPV-rGk74dY7G3YXKZnSGUO91XO6hraA=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">IBS Cargo <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 1K+ downloads</p>
+                                <p class="app__description">An all-in-one logistics solution.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.iraqBridgeibs.cargoapp" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/auPd1DOBA2Y7OM0xeScxwLkYkyKhuv2E4S3yhcncOXYJXmrE-9hgcTB8OzlYCP-Ldp5pzCQemOznBMpw79pGQQ=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Master Cargo <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 1K+ downloads</p>
+                                <p class="app__description">A mobile app for cargo shipment services.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.masterCargo.cargo" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="worked">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/IK5msHx5WRm2AEKWLRAiJmX_--HRdivzjukeRm95pUBc0ZuYBG_9Vog7P7vRR9YXGyBy9IgnZIfx8NVIv3MagA=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Vera Health <span class="app__role">Worked on</span></h4>
+                                <p class="app__meta">Jiasaz Company · 1K+ downloads</p>
+                                <p class="app__description">Company app for VERA Health, a pharmaceutical business based in Erbil.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.jiasaz.verahealth" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/tSPsS8hhCeBEw8WALGC2hJV5sTcTZ4CBlLks66qmOr5O5iFb8O8w72Ba5OcxpBXePVUpdxshEz6omWGIC1_9d8c=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">DOTHawala <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 1K+ downloads</p>
+                                <p class="app__description">Lets customers and suppliers check their daily transactions.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.kardo.exchange" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="assets/img/futian.png" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Futian <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 100+ downloads</p>
+                                <p class="app__description">A shipment tracking app for Futian.</p>
+                                <div class="app__links">
+                                    <a href="https://apps.apple.com/us/app/futian/id6448665449" target="_blank" rel="noreferrer">App Store <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.kardo.futian" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="worked">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/ewZtl_XXndkiqCQoYR00q6Not8jB1ou_uQgSycNNKk2XeHBVJlHcx9R-Ajqd-V0hXDL65SsJxZ1bfGm85gZg=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Doctor Pharma <span class="app__role">Worked on</span></h4>
+                                <p class="app__meta">Jiasaz Company · 100+ downloads</p>
+                                <p class="app__description">Company app for DPH, a pharmaceutical business in the Kurdistan Region.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.jiasaz.doctorpharma" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/oQoCpVM0Unlq3TKhVEtxTQtQcwFj72MHv14s2vW0bkQripySPzn_YublzNakdss7GTvKu5LYSdcu0ikndZAl=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Oneteam HRIS <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 100+ downloads</p>
+                                <p class="app__description">Official human resources app.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.focusoneteam.oneteamhrs" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/xSSiPRE0rsT6paE1gsalasTkp5GpEb4c4pQrMP0aYZ534csjlbSHdoJT2RE2f5477N5vD-jhCcMr7A-ihwFp7w=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Mr.Logistic <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 100+ downloads</p>
+                                <p class="app__description">Global cargo shipping from Iraq.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.mrlogistic.cargoapp" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/C72r8L92L5Fb9jMf-fIzuy3-US5_UlSlCqFW5jRZn7San-M_9Br-v8mInuAaGu5RTIBDs0BzHGaFvVaBe2ckvg=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Dalen Logistics <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 50+ downloads</p>
+                                <p class="app__description">International logistics platform for fast, affordable delivery across Iraq and Kurdistan.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.dalenLogistic" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="worked">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/qdufoRXgfW27JwePGuCdDyZE6OiYTegEErQUpCrJiwdKnLl4FPMzLNskGCZ1oXr3tAD6OQecrzZ5Jkht29b71Q=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Arch Star <span class="app__role">Worked on</span></h4>
+                                <p class="app__meta">Jiasaz Company · 50+ downloads</p>
+                                <p class="app__description">Logistics services from Arch Star.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.archstar.logistics" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/vn_1-v-Pqlo3dkfgxNgYBsvI8P4Unl1rC6xH1LrLkT05AZELwAHoEaKK3_ajCYMl_oQAa2AVycuCO4zLAGCWwA=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Beginner Co <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 50+ downloads</p>
+                                <p class="app__description">Cargo services from a leading cargo company.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.beginnerco.cargo" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/7maWymCiRTvgzQfnhOS2ySvtuXbIRtiz4SoXmJVQBUq-VnDg-IlnVFHReIE04QY-eD-il5aHdxHcl5apJbvLig=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Amool <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 50+ downloads</p>
+                                <p class="app__description">A complete cargo solution.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.dottechcargo.amoolcargo" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/M9Aop9FoYaN-NtaiFLbgt9eVgFZ2JnKgMrPttUD5W7Qy1pcbqvkzMs0JQDOZRQdJsBI-Oi1qvqSTQDZcg9JU=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Bana Co <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 50+ downloads</p>
+                                <p class="app__description">Cargo services from Bana Group.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.banagroup.cargo" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="assets/img/walpy.jpg" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Wallpy <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Smart Vision IQ · 10+ downloads</p>
+                                <p class="app__description">A gallery and portfolio platform for showcasing images, videos, and client quotes.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.wallpy.applications" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="assets/img/london.jpg" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">London Glass <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Smart Vision IQ · 10+ downloads</p>
+                                <p class="app__description">Company listing app for a building and glass business, highlighting its experts.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.smartvision.london_glass" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/kUQAumzYwluyc7RRsuY5EyR0AG09WbFg61azXfAo_t4Z7DMTdHnulJ4ej4VkbmTuMqhv4zjZw7bOkv5QyKrZUg=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Alamoodac <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 10+ downloads</p>
+                                <p class="app__description">A complete shopping destination.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.alamoodac.market" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/Dzbgp1VUYSXiLtjnjgwDHna2WeSkisxkWjdykiKvG5rihF91Kna5oo7YEDlSukNZJfM1fidO6hOQ34NhZ50V7Q=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Golden Speed <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Jiasaz Company · 10+ downloads</p>
+                                <p class="app__description">Shipment tracking and booking for cargo and freight management.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.goldenspeed.jiasaz" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="built">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/7H0FEF7D42c9YJCdGgjPeT9t-hyVj0dibaG_eVZR2hrKgOcVjsbI2z3KIQe_zBopq7jVCiob592UWswH6qaXbQ=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Mihan Jobseeker <span class="app__role">Built</span></h4>
+                                <p class="app__meta">Dwrandaz · 10+ downloads</p>
+                                <p class="app__description">Create a CV and explore job and training opportunities.</p>
+                                <div class="app__links">
+                                    <a href="https://apps.apple.com/in/app/mihan-jobseeker/id6778156286" target="_blank" rel="noreferrer">App Store <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.mihan.mihanjobseeker" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="worked">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/lKnOH96iIVFTXqS4g-Q6bjXjdRAcETDhK2jf0vC59BTfWyfm98ebo6EPVEVW977zDdacWZAZaNQhJGIUCxN8=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Active Pharma <span class="app__role">Worked on</span></h4>
+                                <p class="app__meta">Jiasaz Company · 10+ downloads</p>
+                                <p class="app__description">Company and pharmaceutical business app for Iraqi pharma company Active Pharma.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.activepharma.app" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/rx6haVtvkq4SdClhEPmfStBtJUa6MyXsC2_nhxhLZ35IoVKDci-vPRCsR_CM4EjrL4Jiz8-0WmwgZM3VYKGxww=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Shkar Co <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 10+ downloads</p>
+                                <p class="app__description">Cargo services from Shkar Co.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.shkarco.cargo" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/FT_cB54HPo1_jrvn8UgakenwqJmUnocsFYKYiFtluBtj8WLWgiWGjcmj1KpYTXJpQWCpCWGh-wEFFDqcYzCtBA=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Ams Co <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 5+ downloads</p>
+                                <p class="app__description">Cargo transportation to Dubai.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.ams.cargoapp" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="published">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/3bY4BY5edsG9JTuP-YRGd6nejXJYNCmq7dUIE42a59MCY233aSRpV2ZUb7VonWqkOOzcCISusUrCz9Tvpc-e=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Asna <span class="app__role">Published</span></h4>
+                                <p class="app__meta">Kardokh Hussein · 5+ downloads</p>
+                                <p class="app__description">Cargo and logistics app.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.dottech.asna" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
+                        </li>
+                        <li class="app" data-role="worked">
+                            <img class="app__icon" src="https://play-lh.googleusercontent.com/NkgKsJN-YYdXhZmN9kunW_S0x85Nk9U4dtOstROgDbVkJL2BHGBGy1beH_POkanq-IfeRfEN3AZf8XxQft_-=w240-h480-rw" alt="" loading="lazy" width="56" height="56">
+                            <div class="app__body">
+                                <h4 class="app__name">Middleton Field <span class="app__role">Worked on</span></h4>
+                                <p class="app__meta">Jiasaz Company · 1+ downloads</p>
+                                <p class="app__description">Manage field-team calls, orders, targets, and expenses — including offline.</p>
+                                <div class="app__links"><a href="https://play.google.com/store/apps/details?id=com.jiasaz.middleton" target="_blank" rel="noreferrer">Google Play <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></div>
+                            </div>
                         </li>
                     </ul>
-                </div>
-                <div class="footer__content">
-                    <h4 class="footer__title">Email Me</h4>
 
-                    <a class="footer__contact"
-                        href="https://mail.google.com/mail/?view=cm&fs=1&to=samad.00293265@gmail.com&cc=someone@ola.example&bcc=samad.00293265@gmail.com&su=SUBJECT&body=BODY"
-                        target="_blank">samad.00293265@gmail.com </a>
-
-                </div>
-                <div class="footer__content">
-                    <h4 class="footer__title">Call Me</h4>
-                    <a href="https://wa.me/9647507858839" class="footer__contact">(964) 750 785 88 39</a>
+                    <button class="btn btn--ghost apps__more" id="apps-more" type="button" aria-controls="app-grid" aria-expanded="false">
+                        <span>Show all apps</span> <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+                    </button>
                 </div>
             </div>
+        </section>
+
+        <!--=================== Experience ====================-->
+        <section id="experience" class="section section--alt">
+            <div class="container">
+                <header class="section__header">
+                    <p class="eyebrow">Experience</p>
+                    <h2 class="section__title">Experience &amp; education</h2>
+                </header>
+
+                <div class="experience">
+                    <div class="timeline-block">
+                        <h3 class="timeline-block__title"><i class="ri-briefcase-line" aria-hidden="true"></i> Professional experience</h3>
+                        <ol class="timeline">
+                            <li class="timeline__item reveal">
+                                <span class="timeline__date">Dec 2022 – Present</span>
+                                <h4 class="timeline__title">Mobile Application Developer</h4>
+                                <p class="timeline__org">Jiasaz Company · Erbil, Iraq</p>
+                                <p class="timeline__description">Developing Flutter mobile applications for a range of Iraqi businesses across logistics, pharma, and e-commerce.</p>
+                            </li>
+                            <li class="timeline__item reveal">
+                                <span class="timeline__date">Feb 2024 – Jul 2026</span>
+                                <h4 class="timeline__title">Mobile Application Developer</h4>
+                                <p class="timeline__org">Dotteck · Remote, part-time</p>
+                                <p class="timeline__description">Built mobile applications remotely on a part-time basis.</p>
+                            </li>
+                            <li class="timeline__item reveal">
+                                <span class="timeline__date">Jun 2021 – Oct 2021</span>
+                                <h4 class="timeline__title">IT &amp; Mobile Developer</h4>
+                                <p class="timeline__description">Provided IT support, managed the company website, and developed its mobile application.</p>
+                            </li>
+                            <li class="timeline__item reveal">
+                                <span class="timeline__date">Jul 2020 – Oct 2020</span>
+                                <h4 class="timeline__title">Mobile Application Developer — Intern</h4>
+                                <p class="timeline__description">Completed a Flutter developer internship, contributing to mobile application development.</p>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="timeline-block">
+                        <h3 class="timeline-block__title"><i class="ri-graduation-cap-line" aria-hidden="true"></i> Education</h3>
+                        <ol class="timeline">
+                            <li class="timeline__item reveal">
+                                <span class="timeline__date">2017 – 2021</span>
+                                <h4 class="timeline__title">Software Engineering</h4>
+                                <p class="timeline__description">Software engineering studies from 2017 to 2021.</p>
+                            </li>
+                        </ol>
+                        <div class="experience__cv">
+                            <a class="btn btn--ghost" href="cv.html">View full CV <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                            <a class="text-link" href="cv.pdf" download>Download PDF <i class="ri-download-line" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--=================== Blog ====================-->
+        <section id="blog" class="section">
+            <div class="container writing">
+                <header class="writing__intro">
+                    <p class="eyebrow">Blog</p>
+                    <h2 class="section__title">Articles in progress</h2>
+                    <p class="section__lead">Notes on full-stack and mobile development. Follow me on LinkedIn to catch the first posts.</p>
+                    <a class="text-link" href="https://www.linkedin.com/in/samad-shukr-34a7491aa" target="_blank" rel="noreferrer">Follow on LinkedIn <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </header>
+
+                <ol class="writing__list">
+                    <li class="writing__item reveal">
+                        <h3 class="writing__title">Why I Chose Full-Stack Over Mobile-Only Development</h3>
+                        <p class="writing__description">A personal reflection on shifting focus from mobile apps to complete digital solutions, and how this benefits clients in Erbil and beyond.</p>
+                        <span class="writing__status">Coming soon</span>
+                    </li>
+                    <li class="writing__item reveal">
+                        <h3 class="writing__title">Building Scalable Backend APIs with Laravel and Node.js</h3>
+                        <p class="writing__description">Key lessons from building complete software solutions, from database design to API security and deployment.</p>
+                        <span class="writing__status">Coming soon</span>
+                    </li>
+                    <li class="writing__item reveal">
+                        <h3 class="writing__title">Flutter vs React Native: A Full-Stack Developer's Perspective</h3>
+                        <p class="writing__description">Comparing cross-platform frameworks from the perspective of someone who works with both mobile and web backends.</p>
+                        <span class="writing__status">Coming soon</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!--=================== Contact ====================-->
+        <section id="contact" class="section section--alt">
+            <div class="container contact">
+                <div class="contact__intro reveal">
+                    <p class="eyebrow">Contact</p>
+                    <h2 class="contact__title">Have a project in mind? Let's talk.</h2>
+                    <p class="contact__lead">I'm available for freelance projects and remote roles — web, backend, or mobile. Based in Erbil, Iraq.</p>
+                    <div class="contact__actions">
+                        <a class="btn btn--primary" href="mailto:samad.00293265@gmail.com?subject=Project%20inquiry">Email me <i class="ri-mail-send-line" aria-hidden="true"></i></a>
+                        <a class="btn btn--ghost" href="https://wa.me/9647507858839" target="_blank" rel="noreferrer">WhatsApp <i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <ul class="contact__list reveal">
+                    <li>
+                        <a class="contact__item" href="mailto:samad.00293265@gmail.com">
+                            <i class="ri-mail-line" aria-hidden="true"></i>
+                            <span><small>Email</small>samad.00293265@gmail.com</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact__item" href="https://wa.me/9647507858839" target="_blank" rel="noreferrer">
+                            <i class="ri-whatsapp-line" aria-hidden="true"></i>
+                            <span><small>WhatsApp</small>+964 750 785 8839</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact__item" href="https://www.linkedin.com/in/samad-shukr-34a7491aa" target="_blank" rel="noreferrer">
+                            <i class="ri-linkedin-fill" aria-hidden="true"></i>
+                            <span><small>LinkedIn</small>Samad Shukr</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact__item" href="https://github.com/SamadDev" target="_blank" rel="noreferrer">
+                            <i class="ri-github-fill" aria-hidden="true"></i>
+                            <span><small>GitHub</small>SamadDev</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!--=================== Footer ====================-->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© <span id="year">2026</span> Samad Shukr · SKYRO</p>
+            <nav class="footer__links" aria-label="Footer">
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a href="cv.html">CV</a>
+                <a href="cv.pdf" download>Download PDF</a>
+            </nav>
         </div>
     </footer>
-    <!--=================== SwiperJS  ====================-->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
 
-    <!--=================== ScrollReveal ==================-->
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <a href="#hero" class="to-top" id="to-top" aria-label="Back to top"><i class="ri-arrow-up-line" aria-hidden="true"></i></a>
 
-    <!--=================== Main JS ====================-->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>
