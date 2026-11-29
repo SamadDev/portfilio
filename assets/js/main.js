@@ -3,6 +3,27 @@
    4. Reveal on scroll   5. App filters + show more   6. Footer year
    7. Fallback for app icons that fail to load   8. Clickable project cards */
 
+/* 0. Text in the page's language (English, Arabic, Kurdish Sorani)
+   ----------------------------------------------------------------------- */
+const TEXT = {
+  en: {
+    openMenu: 'Open menu', closeMenu: 'Close menu',
+    showAll: (n) => `Show all ${n} projects`, showFewer: 'Show fewer projects',
+    appStore: (name) => `${name} on the App Store`, googlePlay: (name) => `${name} on Google Play`,
+  },
+  ar: {
+    openMenu: 'فتح القائمة', closeMenu: 'إغلاق القائمة',
+    showAll: (n) => `عرض كل المشاريع (${n})`, showFewer: 'عرض أقل',
+    appStore: (name) => `${name} على App Store`, googlePlay: (name) => `${name} على Google Play`,
+  },
+  ckb: {
+    openMenu: 'کردنەوەی لیست', closeMenu: 'داخستنی لیست',
+    showAll: (n) => `پیشاندانی هەموو پرۆژەکان (${n})`, showFewer: 'کەمتر پیشان بدە',
+    appStore: (name) => `${name} لە App Store`, googlePlay: (name) => `${name} لە Google Play`,
+  },
+};
+const t = TEXT[document.documentElement.lang] || TEXT.en;
+
 /* 1. Mobile menu
    ----------------------------------------------------------------------- */
 const navMenu = document.getElementById('nav-menu');
@@ -12,7 +33,7 @@ function setMenu(open) {
   navMenu.classList.toggle('nav__menu--open', open);
   document.body.classList.toggle('menu-open', open);
   navToggle.setAttribute('aria-expanded', String(open));
-  navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  navToggle.setAttribute('aria-label', open ? t.closeMenu : t.openMenu);
   navToggle.querySelector('i').className = open ? 'ri-close-line' : 'ri-menu-3-line';
 }
 
@@ -109,7 +130,7 @@ document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el))
 
     moreButton.hidden = visible.length <= limit;
     moreButton.setAttribute('aria-expanded', String(expanded));
-    moreButton.querySelector('span').textContent = expanded ? 'Show fewer projects' : `Show all ${visible.length} projects`;
+    moreButton.querySelector('span').textContent = expanded ? t.showFewer : t.showAll(visible.length);
     moreButton.querySelector('i').className = expanded ? 'ri-arrow-up-s-line' : 'ri-arrow-down-s-line';
   }
 
@@ -208,7 +229,7 @@ if (year) year.textContent = new Date().getFullYear();
     link.target = '_blank';
     link.rel = 'noreferrer';
     link.textContent = nameNode.textContent.trim();
-    link.setAttribute('aria-label', `${link.textContent} on ${target === appStore ? 'the App Store' : 'Google Play'}`);
+    link.setAttribute('aria-label', target === appStore ? t.appStore(link.textContent) : t.googlePlay(link.textContent));
     nameNode.replaceWith(link, ' ');
     card.classList.add('app--link');
   });

@@ -1,0 +1,22 @@
+# Samad Shukr – Flutter & Full-Stack Developer (Erbil, Kurdistan, Iraq)
+
+> Samad Shukr is a freelance mobile app and full-stack developer based in Erbil, Kurdistan Region, Iraq. He builds Flutter apps for iOS and Android, backends and APIs (Node.js, Express.js, Laravel, MongoDB, Firebase) and web apps (Vue.js) for companies across Iraq: Erbil, Sulaymaniyah, Duhok, Baghdad and Basra. Available for freelance projects and remote work.
+
+## Key facts
+- Mobile development since 2020; 6+ years of experience
+- 30+ published apps on Google Play and the App Store, 25K+ combined downloads
+- Specialties: cargo, shipping and logistics apps; pharmaceutical sales apps; real estate; e-commerce; business management systems
+- Roles: Mobile Application Developer at Jiasaz Company, Erbil (2022–present); Mobile Application Developer at Dotteck, remote (2024–2026)
+- Education: Software Engineering (2017–2021)
+
+## Contact
+- WhatsApp / phone: +9647507858839
+- Email: samad.00293265@gmail.com
+- LinkedIn: https://www.linkedin.com/in/samad-shukr-34a7491aa
+- GitHub: https://github.com/SamadDev
+
+## Pages
+- [Portfolio (English)](https://samadshkur.vercel.app/): services, projects with App Store and Google Play links, experience
+- [Portfolio (Arabic)](https://samadshkur.vercel.app/ar/)
+- [Portfolio (Kurdish Sorani)](https://samadshkur.vercel.app/ku/)
+- [CV](https://samadshkur.vercel.app/cv.html) and [CV PDF](https://samadshkur.vercel.app/cv.pdf)
