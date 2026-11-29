@@ -1,7 +1,7 @@
 /* SKYRO portfolio — page behaviour
    1. Mobile menu   2. Header + back-to-top on scroll   3. Active nav link
    4. Reveal on scroll   5. App filters + show more   6. Footer year
-   7. Fallback for app icons that fail to load */
+   7. Fallback for app icons that fail to load   8. Clickable project cards */
 
 /* 1. Mobile menu
    ----------------------------------------------------------------------- */
@@ -177,5 +177,39 @@ if (year) year.textContent = new Date().getFullYear();
   // Catch images that already failed before this script ran.
   document.querySelectorAll(ICONS).forEach((img) => {
     if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) replaceWithInitials(img);
+  });
+})();
+
+/* 8. Clickable project cards
+   Clicking anywhere on a card opens the store for the visitor's device:
+   the App Store on iPhone, iPad and Mac, Google Play everywhere else
+   (or whichever store the app is in). The app name becomes a real link
+   stretched over the card, so keyboard, middle-click and "open in new tab"
+   all work; the "App Store" / "Google Play" links still work on their own.
+   ----------------------------------------------------------------------- */
+(() => {
+  const isApple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+
+  document.querySelectorAll('.app').forEach((card) => {
+    const storeLinks = [...card.querySelectorAll('.app__links a')];
+    if (!storeLinks.length) return; // private projects have no public link
+
+    const appStore = storeLinks.find((a) => a.hostname === 'apps.apple.com');
+    const googlePlay = storeLinks.find((a) => a.hostname === 'play.google.com');
+    const target = (isApple ? appStore || googlePlay : googlePlay || appStore) || storeLinks[0];
+
+    const title = card.querySelector('.app__name');
+    const nameNode = title?.firstChild;
+    if (!nameNode || nameNode.nodeType !== Node.TEXT_NODE) return;
+
+    const link = document.createElement('a');
+    link.className = 'app__main-link';
+    link.href = target.href;
+    link.target = '_blank';
+    link.rel = 'noreferrer';
+    link.textContent = nameNode.textContent.trim();
+    link.setAttribute('aria-label', `${link.textContent} on ${target === appStore ? 'the App Store' : 'Google Play'}`);
+    nameNode.replaceWith(link, ' ');
+    card.classList.add('app--link');
   });
 })();

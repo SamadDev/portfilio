@@ -2,8 +2,8 @@
    SKYRO — Samad Shukr portfolio
    Monochrome theme. Sections:
    1. Tokens  2. Base  3. Layout & shared  4. Header  5. Hero  6. About
-   7. Services  8. Projects  9. Experience  10. Blog  11. Contact
-   12. Footer & back-to-top  13. Motion
+   7. Services  8. Projects  9. Experience  10. Contact
+   11. Footer & back-to-top  12. Motion
    ========================================================================== */
 
 /* 1. Tokens
@@ -843,6 +843,7 @@ button {
 }
 
 .app {
+  position: relative;
   display: flex;
   gap: 1.4rem;
   padding: 1.8rem;
@@ -948,6 +949,31 @@ button {
   font-weight: 500;
 }
 
+.app--link {
+  cursor: pointer;
+}
+
+.app__main-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.app--link:hover .app__main-link {
+  text-decoration: underline;
+  text-underline-offset: 0.4rem;
+}
+
+.app__main-link:focus-visible {
+  outline: none;
+}
+
+.app:has(.app__main-link:focus-visible) {
+  outline: 2px solid var(--white);
+  outline-offset: 3px;
+}
+
 .app__links {
   display: flex;
   flex-wrap: wrap;
@@ -959,6 +985,8 @@ button {
 }
 
 .app__links a {
+  position: relative; /* above the card-wide link */
+  z-index: 1;
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
@@ -1083,75 +1111,7 @@ button {
   }
 }
 
-/* 10. Blog
-   ----------------------------------------------------------------------- */
-.writing {
-  display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 6rem;
-  align-items: start;
-}
-
-.writing__intro .section__lead {
-  margin-bottom: 2.4rem;
-}
-
-.writing__list {
-  display: grid;
-  border-top: 1px solid var(--border);
-}
-
-.writing__item {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 0.6rem 2.4rem;
-  padding-block: 2.2rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.writing__title {
-  font-size: 1.7rem;
-  line-height: 1.4;
-}
-
-.writing__description {
-  grid-column: 1;
-  font-size: var(--fs-sm);
-  line-height: 1.65;
-}
-
-.writing__status {
-  grid-column: 2;
-  grid-row: 1;
-  align-self: start;
-  padding: 0.2rem 0.9rem;
-  border: 1px dashed var(--border-strong);
-  border-radius: 99rem;
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-@media (max-width: 900px) {
-  .writing {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 3.2rem;
-  }
-}
-
-@media (max-width: 520px) {
-  .writing__item {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .writing__status {
-    grid-column: 1;
-    grid-row: auto;
-    justify-self: start;
-  }
-}
-
-/* 11. Contact
+/* 10. Contact
    ----------------------------------------------------------------------- */
 .contact {
   display: grid;
@@ -1230,7 +1190,7 @@ button {
   }
 }
 
-/* 12. Footer & back-to-top
+/* 11. Footer & back-to-top
    ----------------------------------------------------------------------- */
 .footer {
   padding-block: 3.2rem;
@@ -1298,7 +1258,7 @@ button {
   }
 }
 
-/* 13. Motion
+/* 12. Motion
    ----------------------------------------------------------------------- */
 .js .reveal {
   opacity: 0;
