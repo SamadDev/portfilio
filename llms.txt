@@ -20,3 +20,9 @@
 - [Portfolio (Arabic)](https://samadshukr.vercel.app/ar/)
 - [Portfolio (Kurdish Sorani)](https://samadshukr.vercel.app/ku/)
 - [CV](https://samadshukr.vercel.app/cv.html) and [CV PDF](https://samadshukr.vercel.app/cv.pdf)
+
+## Focused pages
+- [Flutter Developer in Erbil, Iraq](https://samadshukr.vercel.app/flutter-developer-erbil/): Samad Shukr is a freelance Flutter developer in Erbil, Kurdistan Region, Iraq. 6+ years of Flutter experience and 30+ iOS and Android apps for companies across Iraq.
+- [Mobile App Developer in Iraq](https://samadshukr.vercel.app/mobile-app-developer-iraq/): Hire Samad Shukr, a freelance mobile app developer in Iraq. Flutter iOS and Android apps for logistics, pharma, real estate and commerce. 30+ apps, 25K+ downloads.
+- [Full-Stack Developer in Iraq](https://samadshukr.vercel.app/full-stack-developer-iraq/): Samad Shukr is a freelance full-stack developer in Erbil, Iraq. Node.js, Express, Laravel, Vue.js, MongoDB and Flutter mobile apps for businesses across Iraq.
+- [Remote Flutter Developer (Freelance)](https://samadshukr.vercel.app/remote-flutter-developer/): Samad Shukr, a remote freelance Flutter and full-stack developer based in Erbil, Iraq (UTC+3). 6+ years of Flutter, 30+ apps, available for remote projects worldwide.
