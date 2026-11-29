@@ -16,7 +16,7 @@
 - GitHub: https://github.com/SamadDev
 
 ## Pages
-- [Portfolio (English)](https://samadshkur.vercel.app/): services, projects with App Store and Google Play links, experience
-- [Portfolio (Arabic)](https://samadshkur.vercel.app/ar/)
-- [Portfolio (Kurdish Sorani)](https://samadshkur.vercel.app/ku/)
-- [CV](https://samadshkur.vercel.app/cv.html) and [CV PDF](https://samadshkur.vercel.app/cv.pdf)
+- [Portfolio (English)](https://samadshukr.vercel.app/): services, projects with App Store and Google Play links, experience
+- [Portfolio (Arabic)](https://samadshukr.vercel.app/ar/)
+- [Portfolio (Kurdish Sorani)](https://samadshukr.vercel.app/ku/)
+- [CV](https://samadshukr.vercel.app/cv.html) and [CV PDF](https://samadshukr.vercel.app/cv.pdf)
