@@ -69,9 +69,10 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
 
 document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
-/* 5. App filters + show more
-   Apps are already sorted by downloads in the HTML. Filters show apps by
-   role; "show all" expands past the first rows.
+/* 5. Project filters + show more
+   Cards are already ordered in the HTML: featured first, then by downloads.
+   Filters show one group (featured or a role); "show all" expands past the
+   first rows.
    ----------------------------------------------------------------------- */
 (() => {
   const grid = document.getElementById('app-grid');
@@ -80,28 +81,43 @@ document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el))
   if (!grid || !moreButton) return;
 
   const apps = [...grid.querySelectorAll('.app')];
-  const INITIAL_COUNT = 9;
   let activeFilter = 'all';
   let expanded = false;
 
-  const matches = (app) => activeFilter === 'all' || app.dataset.role === activeFilter;
+  const inGroup = (app, group) => {
+    if (group === 'all') return true;
+    if (group === 'featured') return app.dataset.featured === 'true';
+    return app.dataset.role === group;
+  };
+
+  // Show whole rows: 3 rows on wide screens, 6 cards on phones.
+  const initialCount = () => {
+    const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length || 1;
+    return columns === 1 ? 6 : columns * 3;
+  };
 
   filters.forEach((button) => {
-    const role = button.dataset.filter;
-    const count = role === 'all' ? apps.length : apps.filter((app) => app.dataset.role === role).length;
-    button.querySelector('.filter__count').textContent = count;
+    const group = button.dataset.filter;
+    button.querySelector('.filter__count').textContent = apps.filter((app) => inGroup(app, group)).length;
   });
 
   function render() {
-    const visible = apps.filter(matches);
+    const visible = apps.filter((app) => inGroup(app, activeFilter));
+    const limit = initialCount();
     apps.forEach((app) => { app.hidden = true; });
-    visible.forEach((app, index) => { app.hidden = !expanded && index >= INITIAL_COUNT; });
+    visible.forEach((app, index) => { app.hidden = !expanded && index >= limit; });
 
-    moreButton.hidden = visible.length <= INITIAL_COUNT;
+    moreButton.hidden = visible.length <= limit;
     moreButton.setAttribute('aria-expanded', String(expanded));
-    moreButton.querySelector('span').textContent = expanded ? 'Show fewer apps' : `Show all ${visible.length} apps`;
+    moreButton.querySelector('span').textContent = expanded ? 'Show fewer projects' : `Show all ${visible.length} projects`;
     moreButton.querySelector('i').className = expanded ? 'ri-arrow-up-s-line' : 'ri-arrow-down-s-line';
   }
+
+  let resizeFrame = 0;
+  window.addEventListener('resize', () => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(() => { if (!expanded) render(); });
+  });
 
   filters.forEach((button) => {
     button.addEventListener('click', () => {
@@ -119,7 +135,7 @@ document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el))
   moreButton.addEventListener('click', () => {
     expanded = !expanded;
     render();
-    if (!expanded) document.getElementById('apps').scrollIntoView({ behavior: 'smooth' });
+    if (!expanded) document.getElementById('projects').scrollIntoView({ behavior: 'smooth' });
   });
 
   render();
@@ -135,12 +151,10 @@ if (year) year.textContent = new Date().getFullYear();
    initials instead of a broken image.
    ----------------------------------------------------------------------- */
 (() => {
-  const ICONS = '.app__icon, .feature__icon';
+  const ICONS = '.app__icon';
 
   const initialsFor = (img) => {
-    const name = img.closest('.app, .feature')
-      ?.querySelector('.app__name, .feature__title')
-      ?.firstChild?.textContent.trim() || '';
+    const name = img.closest('.app')?.querySelector('.app__name')?.firstChild?.textContent.trim() || '';
     return name.split(/\s+/).filter(Boolean).slice(0, 2).map((word) => word[0].toUpperCase()).join('') || '?';
   };
 

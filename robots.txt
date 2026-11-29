@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfilio-sand-mu.vercel.app/sitemap.xml
+Sitemap: https://samadshkur.vercel.app/sitemap.xml
