@@ -1,9 +1,9 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "samadshkur.vercel.app" }],
-      "destination": "https://samadshukr.vercel.app/:path*",
+      "destination": "https://samadshukr.vercel.app/$1",
       "permanent": true
     }
   ]
