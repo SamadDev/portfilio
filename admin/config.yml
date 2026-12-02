@@ -1,0 +1,125 @@
+# Admin panel for samadshukr.vercel.app/admin (Sveltia CMS).
+# Saving commits the edited content/*.json to GitHub; the "Build pages"
+# GitHub Action then rebuilds the pages and the CV PDF, and Vercel deploys.
+
+backend:
+  name: github
+  repo: SamadDev/portfilio
+  branch: main
+
+site_url: https://samadshukr.vercel.app
+display_url: https://samadshukr.vercel.app
+logo_url: /assets/img/favicon.svg
+
+media_folder: assets/img/apps
+public_folder: /assets/img/apps
+
+collections:
+  - name: portfolio
+    label: Portfolio
+    files:
+      # ---------------------------------------------------------------- Projects
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        format: json
+        description: >-
+          Every app on the homepage (English, Arabic and Kurdish) and on the CV.
+          Drag to reorder: the page shows them in this order.
+        fields:
+          - name: projects
+            label: Projects
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}} · {{fields.role}}"
+            add_to_top: true
+            fields:
+              - { name: name, label: App name, widget: string }
+              - name: role
+                label: My role
+                widget: select
+                default: built
+                options:
+                  - { label: Built, value: built }
+                  - { label: Worked on, value: worked }
+                  - { label: Published, value: published }
+              - { name: featured, label: Featured, widget: boolean, default: false, hint: "Shown first, with a star, and in the Featured filter." }
+              - { name: private, label: Private client system, widget: boolean, default: false, hint: "No store links; the card says \"Private client system\"." }
+              - { name: icon, label: App icon, widget: image, required: false, hint: "Upload a square icon, or paste a link to one." }
+              - { name: meta_en, label: Category or company (English), widget: string, hint: "For example \"Jiasaz Company\" or \"Real estate\"." }
+              - { name: meta_ar, label: Category or company (Arabic), widget: string, required: false, hint: "Leave empty to use the English text." }
+              - { name: meta_ku, label: Category or company (Kurdish), widget: string, required: false, hint: "Leave empty to use the English text." }
+              - { name: downloads, label: Downloads, widget: string, required: false, hint: "For example 1K+. Leave empty for private apps." }
+              - { name: description_en, label: Description (English), widget: text }
+              - { name: description_ar, label: Description (Arabic), widget: text, required: false, hint: "Leave empty to use the English text." }
+              - { name: description_ku, label: Description (Kurdish), widget: text, required: false, hint: "Leave empty to use the English text." }
+              - { name: tags, label: Tech tags, widget: list, required: false, hint: "Separate with commas, for example Flutter, Node.js." }
+              - { name: app_store, label: App Store link, widget: string, required: false }
+              - { name: google_play, label: Google Play link, widget: string, required: false }
+              - { name: publisher, label: Publisher (shown on the CV), widget: string, required: false }
+
+      # -------------------------------------------------------------- Experience
+      - name: experience
+        label: Experience & education
+        file: content/experience.json
+        format: json
+        description: Jobs and education on the homepage (all three languages) and on the CV. The first item is shown first.
+        fields:
+          - name: jobs
+            label: Jobs
+            widget: list
+            collapsed: true
+            summary: "{{fields.title_en}} · {{fields.date_en}}"
+            add_to_top: true
+            fields:
+              - { name: date_en, label: Dates (English), widget: string, hint: "For example Dec 2022 – Present." }
+              - { name: date_ar, label: Dates (Arabic), widget: string, required: false }
+              - { name: date_ku, label: Dates (Kurdish), widget: string, required: false }
+              - { name: title_en, label: Title (English), widget: string }
+              - { name: title_ar, label: Title (Arabic), widget: string, required: false }
+              - { name: title_ku, label: Title (Kurdish), widget: string, required: false }
+              - { name: org_en, label: Company and place (English), widget: string, required: false }
+              - { name: org_ar, label: Company and place (Arabic), widget: string, required: false }
+              - { name: org_ku, label: Company and place (Kurdish), widget: string, required: false }
+              - { name: description_en, label: Description (English), widget: text, required: false }
+              - { name: description_ar, label: Description (Arabic), widget: text, required: false }
+              - { name: description_ku, label: Description (Kurdish), widget: text, required: false }
+          - name: education
+            label: Education
+            widget: list
+            collapsed: true
+            summary: "{{fields.title_en}} · {{fields.date_en}}"
+            fields:
+              - { name: date_en, label: Dates (English), widget: string, hint: "For example Dec 2022 – Present." }
+              - { name: date_ar, label: Dates (Arabic), widget: string, required: false }
+              - { name: date_ku, label: Dates (Kurdish), widget: string, required: false }
+              - { name: title_en, label: Title (English), widget: string }
+              - { name: title_ar, label: Title (Arabic), widget: string, required: false }
+              - { name: title_ku, label: Title (Kurdish), widget: string, required: false }
+              - { name: org_en, label: Company and place (English), widget: string, required: false }
+              - { name: org_ar, label: Company and place (Arabic), widget: string, required: false }
+              - { name: org_ku, label: Company and place (Kurdish), widget: string, required: false }
+              - { name: description_en, label: Description (English), widget: text, required: false }
+              - { name: description_ar, label: Description (Arabic), widget: text, required: false }
+              - { name: description_ku, label: Description (Kurdish), widget: text, required: false }
+
+      # ----------------------------------------------------------------- Profile
+      - name: profile
+        label: Availability & numbers
+        file: content/profile.json
+        format: json
+        description: The badge and the four numbers at the top of the homepage.
+        fields:
+          - { name: available, label: Show the availability badge, widget: boolean, default: true }
+          - { name: status_en, label: Badge text (English), widget: string }
+          - { name: status_ar, label: Badge text (Arabic), widget: string, required: false }
+          - { name: status_ku, label: Badge text (Kurdish), widget: string, required: false }
+          - name: stats
+            label: Numbers
+            widget: list
+            summary: "{{fields.value}} {{fields.label_en}}"
+            fields:
+              - { name: value, label: Number, widget: string, hint: "For example 30+ or 25K+." }
+              - { name: label_en, label: Label (English), widget: string }
+              - { name: label_ar, label: Label (Arabic), widget: string, required: false }
+              - { name: label_ku, label: Label (Kurdish), widget: string, required: false }

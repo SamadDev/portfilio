@@ -1,0 +1,32 @@
+{
+  "available": true,
+  "status_en": "Available for freelance & remote work",
+  "status_ar": "متاح للعمل الحر والعمل عن بُعد",
+  "status_ku": "ئامادەم بۆ کاری فریلانس و لە دوورەوە",
+  "stats": [
+    {
+      "value": "6+",
+      "label_en": "Years of hands-on mobile experience",
+      "label_ar": "سنوات من الخبرة العملية في تطوير الموبايل",
+      "label_ku": "ساڵ ئەزموونی کرداری لە گەشەپێدانی مۆبایل"
+    },
+    {
+      "value": "30+",
+      "label_en": "Published or contributed apps",
+      "label_ar": "تطبيقاً منشوراً أو شاركت فيه",
+      "label_ku": "ئەپی بڵاوکراوە یان بەشداربووم تێیدا"
+    },
+    {
+      "value": "25K+",
+      "label_en": "Combined store downloads",
+      "label_ar": "تحميل من المتاجر",
+      "label_ku": "داگرتن لە ستۆرەکان"
+    },
+    {
+      "value": "3+",
+      "label_en": "Companies",
+      "label_ar": "شركات",
+      "label_ku": "کۆمپانیا"
+    }
+  ]
+}

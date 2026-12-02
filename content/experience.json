@@ -1,0 +1,76 @@
+{
+  "jobs": [
+    {
+      "date_en": "Dec 2022 – Present",
+      "date_ar": "ديسمبر 2022 – حتى الآن",
+      "date_ku": "کانوونی یەکەمی 2022 – ئێستا",
+      "title_en": "Mobile Application Developer",
+      "title_ar": "مطوّر تطبيقات موبايل",
+      "title_ku": "گەشەپێدەری ئەپی مۆبایل",
+      "org_en": "Jiasaz Company · Erbil, Iraq",
+      "org_ar": "شركة Jiasaz · أربيل، العراق",
+      "org_ku": "کۆمپانیای Jiasaz · هەولێر، عێراق",
+      "description_en": "Developing Flutter mobile applications for a range of Iraqi businesses across logistics, pharma, and e-commerce.",
+      "description_ar": "تطوير تطبيقات Flutter لشركات عراقية في مجالات الشحن والأدوية والتجارة الإلكترونية.",
+      "description_ku": "گەشەپێدانی ئەپی Flutter بۆ کۆمپانیا عێراقییەکان لە بوارەکانی بارهەڵگرتن، دەرمان و بازرگانی ئەلیکترۆنی."
+    },
+    {
+      "date_en": "Feb 2024 – Jul 2026",
+      "date_ar": "فبراير 2024 – يوليو 2026",
+      "date_ku": "شوباتی 2024 – تەممووزی 2026",
+      "title_en": "Mobile Application Developer",
+      "title_ar": "مطوّر تطبيقات موبايل",
+      "title_ku": "گەشەپێدەری ئەپی مۆبایل",
+      "org_en": "Dotteck · Remote, part-time",
+      "org_ar": "Dotteck · عن بُعد، دوام جزئي",
+      "org_ku": "Dotteck · لە دوورەوە، نیوەدەوام",
+      "description_en": "Built mobile applications remotely on a part-time basis.",
+      "description_ar": "بناء تطبيقات موبايل عن بُعد بدوام جزئي.",
+      "description_ku": "دروستکردنی ئەپی مۆبایل لە دوورەوە بە نیوەدەوام."
+    },
+    {
+      "date_en": "Jun 2021 – Oct 2021",
+      "date_ar": "يونيو 2021 – أكتوبر 2021",
+      "date_ku": "حوزەیرانی 2021 – تشرینی یەکەمی 2021",
+      "title_en": "IT & Mobile Developer",
+      "title_ar": "مطوّر تقنية معلومات وموبايل",
+      "title_ku": "گەشەپێدەری IT و مۆبایل",
+      "org_en": "",
+      "org_ar": "",
+      "org_ku": "",
+      "description_en": "Provided IT support, managed the company website, and developed its mobile application.",
+      "description_ar": "تقديم الدعم التقني وإدارة موقع الشركة وتطوير تطبيقها للموبايل.",
+      "description_ku": "پێشکەشکردنی پشتگیری تەکنیکی، بەڕێوەبردنی ماڵپەڕی کۆمپانیا و دروستکردنی ئەپی مۆبایلەکەی."
+    },
+    {
+      "date_en": "Jul 2020 – Oct 2020",
+      "date_ar": "يوليو 2020 – أكتوبر 2020",
+      "date_ku": "تەممووزی 2020 – تشرینی یەکەمی 2020",
+      "title_en": "Mobile Application Developer — Intern",
+      "title_ar": "مطوّر تطبيقات موبايل — متدرّب",
+      "title_ku": "گەشەپێدەری ئەپی مۆبایل — ڕاهێنراو",
+      "org_en": "",
+      "org_ar": "",
+      "org_ku": "",
+      "description_en": "Completed a Flutter developer internship, contributing to mobile application development.",
+      "description_ar": "أكملت تدريباً كمطوّر Flutter وشاركت في تطوير تطبيقات الموبايل.",
+      "description_ku": "ڕاهێنانی گەشەپێدەری Flutter م تەواو کرد و بەشداریم لە دروستکردنی ئەپی مۆبایل کرد."
+    }
+  ],
+  "education": [
+    {
+      "date_en": "2017 – 2021",
+      "date_ar": "2017 – 2021",
+      "date_ku": "2017 – 2021",
+      "title_en": "Software Engineering",
+      "title_ar": "هندسة البرمجيات",
+      "title_ku": "ئەندازیاری نەرمەکاڵا",
+      "org_en": "",
+      "org_ar": "",
+      "org_ku": "",
+      "description_en": "Software engineering studies from 2017 to 2021.",
+      "description_ar": "دراسة هندسة البرمجيات من 2017 إلى 2021.",
+      "description_ku": "خوێندنی ئەندازیاری نەرمەکاڵا لە 2017 تا 2021."
+    }
+  ]
+}
