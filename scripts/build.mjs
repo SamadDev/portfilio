@@ -96,7 +96,7 @@ function projectCard(project, lang) {
 
   return lines(20, [
     `<li class="app${project.featured ? ' app--featured' : ''}" data-role="${role}"${project.featured ? ' data-featured="true"' : ''}>`,
-    `    <img class="app__icon" src="${esc(project.icon)}" alt="" loading="lazy" width="56" height="56">`,
+    `    <img class="app__icon" src="${esc(project.icon)}" alt="${esc(project.name)} app icon" loading="lazy" width="56" height="56">`,
     '    <div class="app__body">',
     project.featured ? `        <p class="app__flag"><i class="ri-star-fill" aria-hidden="true"></i> ${words.featured}</p>` : null,
     `        <h3 class="app__name">${esc(project.name)} <span class="app__role">${words.roles[role]}</span></h3>`,
