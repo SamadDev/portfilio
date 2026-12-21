@@ -1,4 +1,4 @@
-/* SKYRO portfolio — page behaviour
+/* Samad Shukr portfolio — page behaviour
    1. Mobile menu   2. Header + back-to-top on scroll   3. Active nav link
    4. Reveal on scroll   5. App filters + show more   6. Footer year
    7. Fallback for app icons that fail to load   8. Clickable project cards */
